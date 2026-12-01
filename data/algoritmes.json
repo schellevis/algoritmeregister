@@ -6758,12 +6758,12 @@
     },
     {
       "doel": "De Glasgow Coma Schaal (GCS) wordt gebruikt om het bewustzijnsniveau van cliënten met een verlaagd bewustzijn ten gevolge van een mogelijk schedel-hersenletsel vast te stellen en te bewaken. Het meten van het bewustzijn is belangrijk voor het stellen van de diagnose, de prognose en voor het volgen van de toestand van de cliënt. De schaal meet drie reacties waaronder het openen van de ogen (E), de motorische reactie (M) en de verbale reactie (V).",
-      "geregistreerd": "2026-07-02",
+      "geregistreerd": "2026-11-30",
       "id": "41839733",
       "impactassessment": "Ja",
       "juridische_basis": "https://wetten.overheid.nl/BWBR0024705/2026-01-01/0",
       "organisatie": "Gemeente Amsterdam",
-      "status": "in_gebruik",
+      "status": "buiten_gebruik",
       "title": "Glasgow coma scale",
       "toegevoegd": "2026-05-13",
       "url": "https://algoritmes.overheid.nl/nl/algoritme/41839733"
@@ -20114,6 +20114,6 @@
     }
   ],
   "count": 1676,
-  "fetched_at": "2026-11-28T06:17:26Z",
+  "fetched_at": "2026-12-01T06:26:17Z",
   "source_url": "https://algoritmes.overheid.nl/api/algoritme/NLD"
 }
