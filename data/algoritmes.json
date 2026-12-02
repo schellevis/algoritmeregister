@@ -10801,6 +10801,18 @@
       "url": "https://algoritmes.overheid.nl/nl/algoritme/58388121"
     },
     {
+      "doel": "Het doel van het automatiseren van dit proces is om de betaalruns vaker uit te voeren, bijvoorbeeld dagelijks. Dit helpt onze cliënten beter. Met RPA kunnen we het proces goed volgen. We gebruiken de logboeken van de digitale assistent om alles te controleren. De voordelen van het automatiseren van dit proces zijn: · Tijdsbesparing · Zekerheid van afhandeling · Medewerkers ontlasten van repetitieve taken.",
+      "geregistreerd": "2026-12-01",
+      "id": "58389863",
+      "impactassessment": "Onbekend",
+      "juridische_basis": "De Participatiewet en de IOAW zijn wetten in Nederland. Ze helpen mensen die werk zoeken of een uitkering nodig hebben. De Participatiewet zorgt ervoor dat mensen met een afstand tot de arbeidsmarkt ondersteuning krijgen. De IOAW is voor mensen die tijdelijk geen werk hebben en een uitkering willen aanvragen. Beide wetten zijn belangrijk voor sociale zekerheid.",
+      "organisatie": "Gemeente Venlo",
+      "status": "in_gebruik",
+      "title": "Uitvoeren betaalruns uitkeringen",
+      "toegevoegd": "2026-12-02",
+      "url": "https://algoritmes.overheid.nl/nl/algoritme/58389863"
+    },
+    {
       "doel": "Met Akte AI willen we akten zo snel mogelijk en zo juist mogelijk kunnen verwerken. Het helpt ons om efficiënt te werken en de kwaliteit van de akteverwerking te verbeteren.",
       "geregistreerd": "2024-06-04",
       "id": "58455861",
@@ -17173,6 +17185,18 @@
       "url": "https://algoritmes.overheid.nl/nl/algoritme/87239212"
     },
     {
+      "doel": "Doel: Het belang van een correct geregistreerd adres gaat verder dan het op orde houden van de BRP. Vindt er een ramp plaats, dan wil je iedereen in de omgeving tijdig kunnen waarschuwen. Ook worden voorzieningen, uitkeringen of subsidies verstrekt op basis van het in de BRP geregistreerde adres. Impact: Het algoritme controleert gegevens van de burger. Indien er geen bijzonderheden worden geconstateerd, wordt de aanvraag of aangifte verwerkt zonder tussenkomst van een medewerker. Indien er wel een bijzonderheid wordt geconstateerd, valt de aanvraag/aangifte in een wachtkamer. Het algoritme kan alleen automatisch goedkeuren; afkeuren kan alleen de ambtenaar.",
+      "geregistreerd": "2026-12-01",
+      "id": "87342299",
+      "impactassessment": "Ja",
+      "juridische_basis": "De Wet basisregistratie personen (Wet BRP) regelt de registratie van persoonsgegevens door gemeenten. Het Burgerlijk Wetboek bevat de wettelijke basis voor aangiften van burgerlijke stand.",
+      "organisatie": "Gemeente Noardeast Fryslân",
+      "status": "in_gebruik",
+      "title": "eDiensten Burgerzaken",
+      "toegevoegd": "2026-12-02",
+      "url": "https://algoritmes.overheid.nl/nl/algoritme/87342299"
+    },
+    {
       "doel": "De anonimiseringssoftware wordt ingezet om documenten die de gemeente publiceert sneller en beter te anonimiseren. Zo voorkomen we datalekken en dragen we bij aan een betere bescherming van de AVG-rechten van betrokkenen.",
       "geregistreerd": "2025-07-08",
       "id": "87358386",
@@ -20113,7 +20137,7 @@
       "url": "https://algoritmes.overheid.nl/nl/algoritme/99734350"
     }
   ],
-  "count": 1676,
-  "fetched_at": "2026-12-01T06:26:17Z",
+  "count": 1678,
+  "fetched_at": "2026-12-02T06:24:38Z",
   "source_url": "https://algoritmes.overheid.nl/api/algoritme/NLD"
 }
