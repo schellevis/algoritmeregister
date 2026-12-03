@@ -4297,6 +4297,18 @@
       "url": "https://algoritmes.overheid.nl/nl/algoritme/31597539"
     },
     {
+      "doel": "Het doel van dit RPA‑algoritme is om repetitieve en tijdrovende werkzaamheden te automatiseren. Door de taak van het handmatig inplannen van afspraken uit handen te nemen, ontstaat meer ruimte voor fysieke medewerkers om zich te richten op inhoudelijke taken en de dienstverlening richting de inwoner(s). Doordat de bevestigingsbrieven van de gemaakte afspraken door de robot in 'batches' naar de printstraat worden verzonden, wordt het proces bij zowel participatie als bij de printstraat efficiënter gemaakt. De inwoner(s) merkt vrijwel niets van de robot, behalve dat zij wellicht sneller een afspraakuitnodiging/bevestiging ontvangen dan zonder tussenkomst van de robot het geval was.",
+      "geregistreerd": "2026-12-02",
+      "id": "31631987",
+      "impactassessment": "Ja",
+      "juridische_basis": "Participatiewet",
+      "organisatie": "Gemeente Den Haag",
+      "status": "ontwikkeling",
+      "title": "RPA voor Participatie",
+      "toegevoegd": "2026-12-03",
+      "url": "https://algoritmes.overheid.nl/nl/algoritme/31631987"
+    },
+    {
       "doel": "Het algoritme controleert of de gegevens die in een persoonslijst zijn opgenomen voldoen aan de vereisten van het Logisch Ontwerp BRP voor wat betreft de structuur en de inhoud van de gegevens (Structuur- en Domeincontroles). Daarnaast zijn er controles die nagaan of de gegevens voldoen aan de wettelijke voorschriften zoals opgenomen in bijvoorbeeld de Wet BRP en het Burgerlijk Wetboek (Logische controles). Hiermee signaleren we mogelijke afwijkingen in de gegevens die opgenomen zijn in de persoonslijst. Afwijkingen geven we door aan gemeenten. Gemeenten zijn verantwoordelijk voor de kwaliteit en de inhoud van de opgenomen gegevens en alleen zij kunnen gegevens wijzigen (van de eigen ingezetenen). Resultaten van de BCM-run van eind november van elk jaar gebruiken gemeenten voor de (wettelijk verplichte) zelfevaluatie BRP.",
       "geregistreerd": "2025-06-19",
       "id": "31747325",
@@ -9481,6 +9493,18 @@
       "url": "https://algoritmes.overheid.nl/nl/algoritme/53395320"
     },
     {
+      "doel": "Het doel is om de verwerkingstijd van rapportages te verkorten en kwaliteit hiervan te verbeteren. Zolang de robot namelijk de juiste input krijgt aangeleverd door de fysieke medewerker, kan de robot dit zonder typefouten overnemen en verwerken in de rapportage. Bijkomend doel is dat rapportages gestructureerd worden gegenereerd en hierdoor leiden tot betere monitoring van de algehele activiteit. Voor fysieke medewerkers is de impact dat toenemende werklast wordt weggenomen en er meer tijd over blijft voor inhoudelijke(re) zaken. Inwoners en organisaties komen niet rechtstreeks in aanraking met de robot. De robot is slechts voor intern gebruik voor de medewerkers van de gemeente Den Haag.",
+      "geregistreerd": "2026-12-02",
+      "id": "53454195",
+      "impactassessment": "Ja",
+      "juridische_basis": "Het doel is om een efficiënte financiering te waarborgen en risico's zoals renterisico te beheersen bij het aangaan van leningen en het uitzetten van geld dat tijdelijk niet nodig is.",
+      "organisatie": "Gemeente Den Haag",
+      "status": "in_gebruik",
+      "title": "RPA voor dagelijkse kaspositiebepaling",
+      "toegevoegd": "2026-12-03",
+      "url": "https://algoritmes.overheid.nl/nl/algoritme/53454195"
+    },
+    {
       "doel": "Het doel van dit algoritme is bij te dragen aan de juiste beveiliging van informatie die per e-mail wordt verzonden. Het wordt gebruikt door Gemeente Veenendaal bij het verzenden van e-mails naar ontvangers buiten de organisatie. Dat zijn bijvoorbeeld bedrijven en burgers. Het algoritme zorgt ervoor dat er niet te weinig, maar ook niet te veel beveiligingsmaatregelen worden genomen. Het attendeert de verzender van een e-mail op mogelijke gevoelige informatie en moedigt hen aan deze veilig te versturen. De e-mail wordt beveiligd met encryptie, tweefactorauthenticatie voor de ontvanger, de mogelijkheid om de e-mail in te trekken en logging. Ook biedt de applicatie de mogelijkheid om in te zien of de mail en/of de bijlage zijn ingezien door de ontvanger. Op deze manier wordt gevoelige informatie beveiligd, terwijl ongevoelige informatie zonder extra frictie toegankelijk blijft voor de ontvanger. Het algoritme heeft uitsluitend invloed op het proces van e-mailverzending en heeft geen impact op de materiële rechtspositie van burgers of bedrijven.",
       "geregistreerd": "2025-01-28",
       "id": "53462275",
@@ -9923,6 +9947,18 @@
       "title": "iBurgerzaken e-diensten",
       "toegevoegd": "2026-05-13",
       "url": "https://algoritmes.overheid.nl/nl/algoritme/54725326"
+    },
+    {
+      "doel": "Het doel van dit algoritme is om er aan bij te dragen dat informatie die wordt verzonden per e-mail op de juiste wijze wordt beveiligd. Ofwel: niet met te weinig beveiligingsmaatregelen, maar ook niet met te veel. Het algoritme levert hier een bijdrage aan door verzenders van een e-mail te attenderen op gevoelige informatie en aan te moedigen deze informatie vervolgens veilig te verzenden. Als zij hiervoor kiezen dan wordt de e-mail beveiligd met encryptie, tweefactorauthenticatie voor de ontvanger, intrekmogelijkheid en logging. Dit zorgt ervoor dat gevoelige informatie wordt beveiligd, terwijl ongevoelige informatie toegankelijk is zonder extra frictie voor de ontvanger. Het algoritme heeft alleen impact op het proces van het verzenden van e-mails en raakt niet aan de materiële rechtspositie van burgers of bedrijven.",
+      "geregistreerd": "2026-12-02",
+      "id": "54795310",
+      "impactassessment": "Onbekend",
+      "juridische_basis": "",
+      "organisatie": "Gemeente Lopik",
+      "status": "in_gebruik",
+      "title": "Zivver",
+      "toegevoegd": "2026-12-03",
+      "url": "https://algoritmes.overheid.nl/nl/algoritme/54795310"
     },
     {
       "doel": "Het algoritme ondersteunt de medewerker aan de balie bij het vergelijken van een live vastgelegde gezichtsopname met de afbeelding op een identiteitsdocument. De medewerker krijgt een indicatie en eventueel vergelijkingsscore te zien, op basis waarvan hij of zij de inschatting kan maken dat persoon en document bij elkaar horen. Het doel is om identiteitsfraude (zoals look-alike-fraude) te voorkomen en de betrouwbaarheid van gegevens in de BRP te versterken.",
@@ -13681,6 +13717,18 @@
       "url": "https://algoritmes.overheid.nl/nl/algoritme/71397157"
     },
     {
+      "doel": "Schrijf Simpel is ontwikkeld om teksten begrijpelijker, toegankelijker en beter leesbaar te maken voor een breed publiek. Inwoners en bedrijven komen indirect met het algoritme in aanraking via brieven, e-mails, webteksten en andere communicatie die met behulp van Schrijf Simpel is opgesteld of versimpeld.",
+      "geregistreerd": "2026-12-02",
+      "id": "71397968",
+      "impactassessment": "Onbekend",
+      "juridische_basis": "Schrijf Simpel wordt door de afdeling Communicatie ingezet ter ondersteuning van de communicatie van verschillende gemeentelijke diensten. De wettelijke basis voor de onderliggende dienstverlening verschilt per proces en gemeentelijke taak waarvoor de communicatie wordt opgesteld. Schrijf Simpel ondersteunt uitsluitend bij het begrijpelijk formuleren van teksten en verandert de wettelijke grondslag van het onderliggende proces niet.",
+      "organisatie": "Gemeente Den Haag",
+      "status": "in_gebruik",
+      "title": "Schrijf Simpel",
+      "toegevoegd": "2026-12-03",
+      "url": "https://algoritmes.overheid.nl/nl/algoritme/71397968"
+    },
+    {
       "doel": "Doel: Leges zijn vergoedingen voor gemeentelijke dienstverlening. De tarieven worden vastgesteld door de gemeenteraad en staan in de Legesverordening. Om leges te kunnen heffen bepalen wij grondslagsoorten en legessoorten. Leges worden berekend over een grondslag. De grondslagsoort bepaalt waar de grondslag voor de legesberekening gevonden kan worden. Impact : De legesbedragen voor deze aanvragen worden aan de hand van door de gemeente in Centric Leefomgeving ingevoerde rekenregels berekent.",
       "geregistreerd": "2024-08-06",
       "id": "71433732",
@@ -13787,6 +13835,18 @@
       "title": "Kentekenherkenning autoluwe binnenstad",
       "toegevoegd": "2026-05-13",
       "url": "https://algoritmes.overheid.nl/nl/algoritme/71844868"
+    },
+    {
+      "doel": "Het algoritme is ontwikkeld om Bibob‑onderzoeken sneller en zorgvuldiger te maken door automatisch documenten te controleren op volledigheid, afwijkingen en mogelijke vervalsingen, zodat onderzoekers geen signalen van ondermijning missen en tijd besparen, en ondernemers minder administratieve lasten ondervinden doordat zij gerichtere en kortere vragen krijgen. Burgers en bedrijven komen alleen indirect met het algoritme in aanraking: wanneer zij een vergunning of andere rechtshandeling aanvragen, worden hun ingediende documenten in de pilot met behulp van de tool gescand, maar een menselijke onderzoeker beoordeelt altijd zelf de aanvraag en neemt de uiteindelijke beslissing.",
+      "geregistreerd": "2026-12-02",
+      "id": "71964919",
+      "impactassessment": "Ja",
+      "juridische_basis": "De inzet van dit algoritme vindt plaats binnen het Bibob‑proces op basis van de Wet bevordering integriteitsbeoordelingen door het openbaar bestuur (Wet Bibob). Deze wet geeft gemeenten de taak om te onderzoeken of er een risico bestaat dat een vergunning, subsidie, overheidsopdracht of vastgoedtransactie wordt misbruikt voor criminele activiteiten. Het doel van de wet is om te voorkomen dat de overheid onbedoeld criminaliteit mogelijk maakt en om bonafide ondernemers te beschermen. De wet biedt bestuursorganen daarom de mogelijkheid om achtergrondinformatie te verzamelen en te beoordelen voordat een vergunning of andere rechtshandeling wordt verleend. Het algoritme ondersteunt uitsluitend dit bestaande proces; alle besluiten blijven menselijke besluiten volgens de regels van de Wet Bibob.",
+      "organisatie": "Gemeente Den Haag",
+      "status": "in_gebruik",
+      "title": "Integrity - Bibob documentanalyse",
+      "toegevoegd": "2026-12-03",
+      "url": "https://algoritmes.overheid.nl/nl/algoritme/71964919"
     },
     {
       "doel": "Het doel van het algoritme is om de aangeleverde personalia te vergelijken met de gegevens in de SKDB. Er komen te veel sets met personalia per dag binnen om de taak handmatig uit te voeren, daarom wordt hier een algoritme gebruikt als hulpmiddel. De toegevoegde waarde van het algoritme in dit proces is dat het enorm veel tijd bespaart. Het is onmogelijk om alle aangeleverde personalia handmatig te matchen. Ook kan inzet van het algoritme onjuistheden door menselijk handelen voorkomen en/of beperken.",
@@ -14087,6 +14147,18 @@
       "title": "Gezonde Gebiedsontwikkeling",
       "toegevoegd": "2026-05-13",
       "url": "https://algoritmes.overheid.nl/nl/algoritme/73681931"
+    },
+    {
+      "doel": "Medewerkers kunnen Copilot Chat gebruiken voor veel verschillende taken. Je kunt de tool bijvoorbeeld vragen stellen, teksten of plaatjes laten maken, en teksten laten vertalen of samenvatten. Dit helpt om het dagelijkse werk sneller en makkelijker te doen. Ook leer je door het gebruik van Copilot Chat meer over hoe kunstmatige intelligentie (AI) werkt. Het is wel belangrijk dat medewerkers goed letten op de risico's van deze AI-hulpmiddelen. De gemeente ziet de voordelen van AI en volgt de ontwikkelingen op de voet. We willen graag gebruikmaken van deze nieuwe techniek, maar dat moet wel veilig en verstandig gebeuren. Daarom heeft de gemeente duidelijke spelregels gemaakt. In deze regels staat hoe je Copilot Chat op een goede manier gebruikt tijdens je werk.",
+      "geregistreerd": "2026-12-01",
+      "id": "73729929",
+      "impactassessment": "Onbekend",
+      "juridische_basis": "De Europese AI-verordening De Algemene Verordening Gegevensbescherming (AVG) Baseline Informatiebeveiliging Overheid (BIO)",
+      "organisatie": "Gemeente Haarlemmermeer",
+      "status": "ontwikkeling",
+      "title": "Microsoft 365 Copilot Chat",
+      "toegevoegd": "2026-12-03",
+      "url": "https://algoritmes.overheid.nl/nl/algoritme/73729929"
     },
     {
       "doel": "Efficiënt en uniform behandelen van en besluiten op aanvragen, mutaties en heronderzoeken voor bijstand, bijzondere bijstand, IIT, verhaal op onderhoudsplichtigen en terugvordering van te veel ontvangen bijstand. Het algoritme wordt ingezet in een applicatie voor inwoners van de ca. 80 aangesloten gemeenten en controleert gedurende het proces of wordt voldaan aan verschillende (wettelijke) criteria. De consulent krijgt gedurende de hele behandeling de mogelijkheid om af te wijken van de voorgestelde keuzes van het kennissysteem.",
@@ -20137,7 +20209,7 @@
       "url": "https://algoritmes.overheid.nl/nl/algoritme/99734350"
     }
   ],
-  "count": 1678,
-  "fetched_at": "2026-12-02T06:24:38Z",
+  "count": 1684,
+  "fetched_at": "2026-12-03T06:24:54Z",
   "source_url": "https://algoritmes.overheid.nl/api/algoritme/NLD"
 }
