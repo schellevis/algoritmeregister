@@ -8317,6 +8317,18 @@
       "url": "https://algoritmes.overheid.nl/nl/algoritme/47482483"
     },
     {
+      "doel": "Doel: Het belang van een correct geregistreerd adres gaat verder dan het op orde houden van de BRP. Vindt er een ramp plaats, dan wil je iedereen in de omgeving tijdig kunnen waarschuwen. Ook worden voorzieningen, uitkeringen of subsidies verstrekt op basis van het in de BRP geregistreerde adres. Impact: Het algoritme controleert gegevens van de burger. Indien er geen bijzonderheden worden geconstateerd, wordt de aanvraag of aangifte verwerkt zonder tussenkomst van een medewerker. Indien er wel een bijzonderheid wordt geconstateerd, valt de aanvraag/aangifte in een wachtkamer. Het algoritme kan alleen automatisch goedkeuren; afkeuren kan alleen de ambtenaar.",
+      "geregistreerd": "2026-07-21",
+      "id": "47496574",
+      "impactassessment": "Ja",
+      "juridische_basis": "De Wet basisregistratie personen (Wet BRP) regelt de registratie van persoonsgegevens door gemeenten. Het Burgerlijk Wetboek bevat de wettelijke basis voor aangiften van burgerlijke stand.",
+      "organisatie": "Gemeente Nissewaard",
+      "status": "in_gebruik",
+      "title": "eDiensten Burgerzaken",
+      "toegevoegd": "2026-12-04",
+      "url": "https://algoritmes.overheid.nl/nl/algoritme/47496574"
+    },
+    {
       "doel": "Het doel is de verkeersveiligheid, doorstroom en bereikbaarheid te verbeteren. Daarnaast moet het ook bijdragen aan minder CO2-uitstoot doordat het verkeer soepeler doorrijdt. De inzet van de iVRI's draagt bij aan een efficiënte doorstroming en bereikbaarheid op kruispunten op een veilige manier (zonder dat mensen voor niks staan te wachten en een logische volgorde). Het draagt bij aan de opgave mobiliteit van de gemeente. Ook is de inzet van de iVRI's noodzakelijk om de taak als wegbeheerder van gemeentelijke wegen op een efficiënte manier uit te kunnen voeren. Het algoritme heeft invloed op verkeersdeelnemers (automobilisten, wandelaars, fietsers, vrachtwagens, OV, nood- en hulpdiensten, etc) omdat het de kleur van de verkeerslichten bepaalt en hoe lang iedere verkeersdeelnemer moet wachten.",
       "geregistreerd": "2026-08-05",
       "id": "47551930",
@@ -20209,7 +20221,7 @@
       "url": "https://algoritmes.overheid.nl/nl/algoritme/99734350"
     }
   ],
-  "count": 1684,
-  "fetched_at": "2026-12-03T06:24:54Z",
+  "count": 1685,
+  "fetched_at": "2026-12-04T06:18:17Z",
   "source_url": "https://algoritmes.overheid.nl/api/algoritme/NLD"
 }
