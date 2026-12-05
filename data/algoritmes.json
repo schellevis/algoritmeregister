@@ -4693,6 +4693,18 @@
       "url": "https://algoritmes.overheid.nl/nl/algoritme/33327482"
     },
     {
+      "doel": "Het is de missie van Dienst Toeslagen om vitale voorzieningen voor iedereen betaalbaar te maken. Met vitale voorzieningen bedoelt Dienst Toeslagen de voorzieningen die nodig zijn om mee te kunnen doen in de maatschappij. Zoals een woning, toegang hebben tot zorg en toegang tot zorg voor kinderen. Met het tijdig en juist uitkeren van toeslagen, te weten zorgtoeslag, kinderopvangtoeslag, huurtoeslag en kindgebonden budget, maakt Dienst Toeslagen deze voorzieningen voor burgers betaalbaar. Volgens de Algemene Wet Inkomensafhankelijke Regelingen (Awir) moeten burgers de meeste toeslagen zelf aanvragen. Ook zijn burgers zelf verantwoordelijk voor het doorgeven van wijzigingen die relevant zijn voor het berekenen van het recht op en de hoogte van de toeslag. Om burgers hier zo goed mogelijk bij te helpen, verstuurt Dienst Toeslagen individuele attentiebrieven. Met deze brieven krijgen burgers een seintje wanneer ze mogelijk recht hebben op een toeslag of wanneer ze een wijziging moeten doorgegeven. Om deze brieven te kunnen versturen, wordt gebruikgemaakt van algoritmes. Het gaat dan om het selecteren van data om een brief te kunnen versturen aan de burger. De selectieregels in het algoritme worden door een medewerker of in teamverband afhankelijk van het doel van de attenderingsbrief bepaald. Is het doel om burgers die mogelijk recht hebben op zorgtoeslag te attenderen, dan worden de selectieregels opgesteld om alleen de burgers te selecteren die mogelijk recht hebben. Bijvoorbeeld door te kijken naar relevante contragegevens als inkomen, vermogen en zorgverzekerdheid. Ook worden de selectieregels bepaald aan de hand van criteria die te herleiden zijn tot de wettelijke voorwaarden voor de aanspraak op een toeslag. Hiermee wordt bepaald wie een attentiebrief krijgt. Daarnaast controleren medewerkers met een steekproef of het selecteren van burgers en het samenstellen van de attentiebrief juist verloopt. Wanneer de burger naar aanleiding van een attentiebrief een toeslag aanvraagt of een wijziging doorgeeft, wordt de toeslag berekend en ontvangt de burger een (nieuwe) voorschotbeschikking. Daarna wordt de toeslag uitbetaald of aangepast. Dit gebeurt dan weer volgens het algoritme Verlenen -zorgtoeslag, -huurtoeslag, -kindgebondenbudget en -kinderopvangtoeslag.",
+      "geregistreerd": "2026-12-04",
+      "id": "33443573",
+      "impactassessment": "Ja",
+      "juridische_basis": "De wettelijke grondslag en het gebruik en verzamelen van gegevens is geregeld in de Algemene wet inkomensafhankelijke regelingen (Awir). Het attenderen van burgers valt te herleiden tot de wettelijke taak van Dienst Toeslagen, te weten het toekennen, uitbetalen en terugvorderen van tegemoetkomingen (artikel 11, tweede lid, Awir). Voor het attenderen van burgers op het doorgeven van een wijziging in de aanvraag is de grondslag te vinden in de wettelijke opdracht van Dienst Toeslagen om het toeslagenvoorschot zoveel mogelijk te schatten tot het bedrag waarop de tegemoetkoming vermoedelijk wordt vastgesteld (artikel 16, eerste lid, Awir). Daarnaast wordt met het attenderen op het doorgeven van wijzigingen in feite ook gewezen op de spontane inlichtingenplicht voor de burger om specifieke wijzigingen door te geven, zoals het inkomen, opvanggegevens en huurverhogingen(artikel 17 Awir in samenhang met artikel 5 Uitvoeringsregeling Awir). Voor het attenderen van burgers op niet-gebruik ligt de grondslag in artikel 15, zevende lid, Awir. Voor het verzamelen en verwerken van gegevens ligt de bevoegdheid in artikel 39 Awir voor de inspecteur van de Belastingdienst en in artikel 38 Awir voor andere instanties.",
+      "organisatie": "Dienst Toeslagen",
+      "status": "in_gebruik",
+      "title": "Versturen attenderingsbrieven",
+      "toegevoegd": "2026-12-05",
+      "url": "https://algoritmes.overheid.nl/nl/algoritme/33443573"
+    },
+    {
       "doel": "Het doel van het algoritme is inwoners en ondernemers helpen bij digitale aanvragen of aangiftes. Het algoritme verwerkt bepaalde aanvragen en aangiftes helemaal automatisch. Het algoritme controleert de gegevens van de inwoner. Alleen als de gemeente meer gegevens nodig heeft of controles of acties nodig zijn, springt een medewerker van burgerzaken bij. Het algoritme kan alleen een aanvraag of aangifte goedkeuren. Afkeuren kan alleen de medewerker burgerzaken. Gebruik van het algoritme pakt nooit negatief uit voor de inwoner. Inwoners die hun aanvragen liever niet digitaal indienen blijven welkom aan de balie. Bijvoorbeeld wanneer inwoners niet goed met computers kunnen omgaan.",
       "geregistreerd": "2025-02-03",
       "id": "33464754",
@@ -7139,6 +7151,18 @@
       "title": "Octobox Anonimiseren",
       "toegevoegd": "2026-05-13",
       "url": "https://algoritmes.overheid.nl/nl/algoritme/42827418"
+    },
+    {
+      "doel": "Het is de taak van Dienst Toeslagen om het beroep van een burger volgens de AWB (Algemene Wet Bestuursrecht) te behandelen. Dit moet zo efficiënt mogelijk gebeuren. De inhoudelijke beoordeling en behandeling van het beroep worden uitgevoerd door een medewerker. Het eventuele verlenen en intrekken van uitstel van betaling gebeurt handmatig door de behandelaar. Als Toeslagen bij de (nieuwe) behandeling van het dossier de burger gelijk geeft, wordt de beslissing op bezwaar herzien. Als Dienst Toeslagen zich niet kan voegen naar de gronden die zijn aangevoerd in het beroepschrift, wordt het werkproces Verweren Beroep gestart. De overige stappen in het proces Behandelen Beroep worden uitgevoerd door een medewerker, met uitzondering van het eventuele laatste stapje: het berekenen en uitbetalen van de toeslag als geheel of gedeeltelijk aan het beroep wordt tegemoetgekomen. Dit gebeurt volgens het algoritme Verlenen - Zorgtoeslag, - Huurtoeslag, - Kindgebonden Budget en - Kinderopvangtoeslag.",
+      "geregistreerd": "2026-12-04",
+      "id": "42851921",
+      "impactassessment": "Ja",
+      "juridische_basis": "Voor meer informatie zie: https://wetten.overheid.nl De wettelijke grondslag en het gebruik en verzamelen van gegevens is geregeld in de Algemene wet inkomensafhankelijke regelingen (Awir) en de Wet zorgtoeslag. Voor meer informatie zie https://wetten.overheid.nl Daarnaast is ook het Algemeen Wet Bestuursrecht van toepassing. Met name hoofdstukken 6 en 7.",
+      "organisatie": "Dienst Toeslagen",
+      "status": "in_gebruik",
+      "title": "Behandelen Beroep",
+      "toegevoegd": "2026-12-05",
+      "url": "https://algoritmes.overheid.nl/nl/algoritme/42851921"
     },
     {
       "doel": "Zo goed mogelijk de inwoner begrijpen en hem aan het juiste antwoord helpen. Dat kan soms een inhoudelijk of procedureel antwoord zijn, soms een doorverwijzing of een overdracht naar een (livechat-)medewerker. De virtuele assistent wordt alleen ingezet om meer hulp te kunnen bieden door landelijk vastgestelde antwoorden te geven op burger- en ondernemersvragen of doorverwijzing naar een medewerker.",
@@ -15085,6 +15109,18 @@
       "url": "https://algoritmes.overheid.nl/nl/algoritme/77698719"
     },
     {
+      "doel": "Het is de taak van Dienst Toeslagen om bezwaren van burgers volgens de Algemene wet bestuursrecht (Awb) te behandelen. De bezwaarbehandelaar beoordeelt aan de hand van de inhoud van het bezwaarschrift of het bestreden besluit correct is, of dat er aanleiding is om een nieuw besluit te nemen. Dit resulteert in een beslissing op bezwaar. Binnen het proces Behandelen Bezwaar worden een aantal onderdelen door algoritmes uitgevoerd. Het gaat daarbij om het selecteren van gegevens voor het versturen van een ontvangstbevestiging aan de indiener en het verlenen van uitstel van betaling wanneer er een openstaande vordering is over het jaar en de regeling waarop het bezwaar betrekking heeft. Na de behandeling van het bezwaar en het mededelen van het resultaat aan de burger wordt het uitstel van betaling weer ingetrokken. De overige onderdelen van het proces Behandelen Bezwaar worden uitgevoerd door een medewerker, met uitzondering van het berekenen en uitbetalen van de toeslag wanneer geheel of gedeeltelijk aan het bezwaar wordt tegemoetgekomen. Dit gebeurt volgens de algoritmes Verlenen Zorgtoeslag, Verlenen Huurtoeslag, Verlenen Kindgebonden Budget en Verlenen Kinderopvangtoeslag.",
+      "geregistreerd": "2026-12-04",
+      "id": "77725716",
+      "impactassessment": "Ja",
+      "juridische_basis": "Voor meer informatie zie: https://wetten.overheid.nl De wettelijke grondslag en het gebruik en verzamelen van gegevens is geregeld in de Algemene wet inkomensafhankelijke regelingen (Awir) en de Wet zorgtoeslag. Voor meer informatie zie Daarnaast is ook het Algemeen Wet Bestuursrecht van toepassing. Met name hoofdstukken 6 en 7.",
+      "organisatie": "Dienst Toeslagen",
+      "status": "in_gebruik",
+      "title": "Behandelen Bezwaar",
+      "toegevoegd": "2026-12-05",
+      "url": "https://algoritmes.overheid.nl/nl/algoritme/77725716"
+    },
+    {
       "doel": "Snel duidelijke, goed gestructureerde teksten schrijven. Betere communicatie naar burgers en bedrijven.",
       "geregistreerd": "2025-05-06",
       "id": "77812171",
@@ -20221,7 +20257,7 @@
       "url": "https://algoritmes.overheid.nl/nl/algoritme/99734350"
     }
   ],
-  "count": 1685,
-  "fetched_at": "2026-12-04T06:18:17Z",
+  "count": 1688,
+  "fetched_at": "2026-12-05T06:17:16Z",
   "source_url": "https://algoritmes.overheid.nl/api/algoritme/NLD"
 }
