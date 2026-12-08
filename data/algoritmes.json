@@ -15470,12 +15470,12 @@
     },
     {
       "doel": "Om de werkzoekende te ondersteunen in zijn oriëntatie of zoektocht naar werk biedt de gemeente Amsterdam de burger een online matchingsplatform als instrument aan. De werkzoekende kan een persoonlijk profiel aanmaken, eventueel met ondersteuning van de klantbegeleider. Dit persoonlijke profiel bestaat uit een aantal onderwerpen: kwaliteiten, beschikbaarheid, belastbaarheid, motivatie, interesses en ervaring. Vanuit dit persoonlijke profiel kan de werkzoekende ter oriëntatie inzicht krijgen in potentiële functies en beroepen die bij het profiel en daarmee deze werkzoekende passen, inclusief een overzicht van de actuele arbeidsmarktdata over de beroepen/ functies. De werkzoekende kan zelf in de vacatures zoeken of op basis van zijn profiel of filters zoekopdrachten aanmaken, waarmee de werkzoekende automatisch vacatures ontvangt (met een notificatie via e-mail). Binnen het online matchingsplatform kunnen werkzoekende zoeken in alle online gepubliceerde vacatures in Nederland plus de vacatures die de gemeente en het UWV voor hen hebben geacquireerd. Het persoonlijke profiel kan worden ingezien door professionals die de Amsterdammer ondersteunen in het oriënteren op en vinden van werk. Nadat zowel de Amsterdammer als de klantbegeleider het persoonlijke profiel zichtbaar hebben gemaakt, wordt het persoonlijke profiel inzichtelijk voor werkgevers die vanuit het Werkgeversservicepunt toegang hebben gekregen tot het platform. Het profiel is niet zichtbaar voor andere werkzoekenden.",
-      "geregistreerd": "2025-09-17",
+      "geregistreerd": "2026-12-07",
       "id": "79334684",
       "impactassessment": "Ja",
       "juridische_basis": "",
       "organisatie": "Gemeente Amsterdam",
-      "status": "ontwikkeling",
+      "status": "in_gebruik",
       "title": "Matchen op vacatures",
       "toegevoegd": "2026-05-13",
       "url": "https://algoritmes.overheid.nl/nl/algoritme/79334684"
@@ -20258,6 +20258,6 @@
     }
   ],
   "count": 1688,
-  "fetched_at": "2026-12-05T06:17:16Z",
+  "fetched_at": "2026-12-08T06:18:44Z",
   "source_url": "https://algoritmes.overheid.nl/api/algoritme/NLD"
 }
