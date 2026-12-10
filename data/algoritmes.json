@@ -2149,6 +2149,18 @@
       "url": "https://algoritmes.overheid.nl/nl/algoritme/22391692"
     },
     {
+      "doel": "De politiemedewerker hoeft tijdens het verhoor niet meer mee te typen. Daardoor kan de medewerker beter luisteren naar wat er wordt gezegd. Het gesprek verloopt sneller en prettiger. Dit helpt om een completer verslag te maken. Hierdoor kan het strafproces sneller verlopen. Doordat medewerkers minder tijd kwijt zijn aan het uitwerken van verhoren, houden zij meer tijd over voor ander politiewerk.",
+      "geregistreerd": "2026-12-09",
+      "id": "22441371",
+      "impactassessment": "Ja",
+      "juridische_basis": "Voor een verhoor en voor het gebruik van dit systeem gelden drie wetten: artikel 3 van de Politiewet, de Wet politiegegevens en het Wetboek van Strafvordering.",
+      "organisatie": "Politie",
+      "status": "ontwikkeling",
+      "title": "Spraak-naar-tekst systeem voor verhoren",
+      "toegevoegd": "2026-12-10",
+      "url": "https://algoritmes.overheid.nl/nl/algoritme/22441371"
+    },
+    {
       "doel": "Met dit algoritme kan de Provincie ervoor zorgen dat de kwaliteit van haar wegen voldoet aan de nationale standaarden volgens CROW146a. Het algoritme helpt bij het vaststellen van schade aan de wegen en de benodigde handelingen.",
       "geregistreerd": "2025-02-05",
       "id": "22472410",
@@ -2713,6 +2725,18 @@
       "url": "https://algoritmes.overheid.nl/nl/algoritme/24667135"
     },
     {
+      "doel": "Het doel van het algoritme is het anonimiseren van privacygevoelige informatie in informatieobjecten. Hierdoor wordt de persoonlijke informatie beschermd en blijft de privacy van individuen gewaarborgd.",
+      "geregistreerd": "2026-12-09",
+      "id": "24695624",
+      "impactassessment": "Onbekend",
+      "juridische_basis": "Wet open overheid Wet elektronische publicaties",
+      "organisatie": "Gemeente Goirle",
+      "status": "in_gebruik",
+      "title": "Anonimiseren",
+      "toegevoegd": "2026-12-10",
+      "url": "https://algoritmes.overheid.nl/nl/algoritme/24695624"
+    },
+    {
       "doel": "Het doel van het algoritme in Signalen is dat meldingen (die gedaan worden bij de gemeente) direct in de juiste categorie worden geregistreerd. De lijst met categorien waar een melding over gedaan kan worden bij de gemeente is uitgebereid en niet overzichtelijk voor melders van buiten de organisatie. Het algoritme schat op basis van de meldtekst in wat de correcte catagorie is van de melding. Hierdoor hoeft er geen menselijke handeling meer worden gedaan om meldingen bij de juiste afhandelteams te krijgen.",
       "geregistreerd": "2025-01-08",
       "id": "24724122",
@@ -2819,6 +2843,18 @@
       "title": "Toezicht en handhaving Milieu",
       "toegevoegd": "2026-05-13",
       "url": "https://algoritmes.overheid.nl/nl/algoritme/24996567"
+    },
+    {
+      "doel": "Het doel van de e-diensten met het onderliggende algoritme is inwoners en ondernemers maximaal ondersteunen/begeleiden bij een digitale aanvraag. Daardoor kan deze aanvraag juist en volledig worden ingediend. Het algoritme controleert verschillende gegevens van de inwoner. Als er geen aanvullende gegevens nodig zijn van de inwoner en er geen handmatige acties of controles van de gemeente zijn vereist (zoals bijvoorbeeld ondertekening) om de aanvraag te verwerken, dan kan deze verwerkt worden zonder tussenkomst van een burgerzakenmedewerker. Zijn er wel aanvullende gegevens, controles of acties nodig, dan komt de aanvraag/aangifte altijd terecht in een werklijst. Daar wordt deze gecontroleerd door een burgerzakenmedewerker. Het algoritme kan alleen automatisch een aanvraag/aangifte goedkeuren. Een aanvraag/aangifte afkeuren kan alleen de burgerzakenmedewerker. De impact is dat een dergelijke aanvraag efficiënt kan worden afgehandeld door de gemeente; een inwoner/bedrijf heeft namelijk diverse stappen (werkzaamheden) al uitgevoerd, waardoor de ambtenaar meer tijd overhoudt voor de bijzondere en/of ingewikkelde aangiften/aanvragen die de gemeente ontvangt. In een aantal gevallen kan deze aanvraag zelfs volledig automatisch worden verwerkt. De kwaliteit van de dienstverlening gaat door deze diensten omhoog, net als de kwaliteit van de gegevens in de BRP.",
+      "geregistreerd": "2026-12-09",
+      "id": "25135161",
+      "impactassessment": "Onbekend",
+      "juridische_basis": "Wet basisregistratie personen Wet rechten burgerlijke stand",
+      "organisatie": "Gemeente Goirle",
+      "status": "in_gebruik",
+      "title": "iBurgerzaken e-diensten",
+      "toegevoegd": "2026-12-10",
+      "url": "https://algoritmes.overheid.nl/nl/algoritme/25135161"
     },
     {
       "doel": "Automatische voorafhandeling van facturen. De facturen worden daarna nog door mensen afgehandeld.",
@@ -8197,6 +8233,18 @@
       "url": "https://algoritmes.overheid.nl/nl/algoritme/46844330"
     },
     {
+      "doel": "De gemeente Nissewaard gebruikt een scanauto om te controleren of voor geparkeerde voertuigen parkeerbelasting is betaald. De scanauto leest kentekens en controleert automatisch of een geldig parkeerrecht aanwezig is. Hiermee kan de gemeente efficiënter toezicht houden op betaald parkeren. Burgers komen met het algoritme in aanraking wanneer hun voertuig wordt gescand in een gebied waar betaald parkeren geldt. Wanneer geen geldig parkeerrecht wordt gevonden, volgt altijd eerst een menselijke controle voordat een naheffingsaanslag wordt opgelegd.",
+      "geregistreerd": "2026-12-09",
+      "id": "46852784",
+      "impactassessment": "Ja",
+      "juridische_basis": "De verwerking van persoonsgegevens vindt plaats voor de uitvoering van een publieke taak van de gemeente, namelijk het heffen en handhaven van parkeerbelasting. De wettelijke grondslag is artikel 6 lid 1 onder e AVG, artikel 149 en 225 van de Gemeentewet en de Parkeer- en parkeerbelastingverordening Nissewaard.",
+      "organisatie": "Gemeente Nissewaard",
+      "status": "in_gebruik",
+      "title": "Kentekencamerahandhaving scanauto parkeren (pilot)",
+      "toegevoegd": "2026-12-10",
+      "url": "https://algoritmes.overheid.nl/nl/algoritme/46852784"
+    },
+    {
       "doel": "In opsporingsonderzoeken worden media, zoals telefoons, computers en digitale camera's in beslag genomen. De algoritmes in Hansken maken het mogelijk om de aanwezige digitale sporen, zoals bestanden, plaatjes en chat berichten, inzichtelijk en doorzoekbaar te maken.",
       "geregistreerd": "2026-01-26",
       "id": "46885799",
@@ -9122,10 +9170,10 @@
     },
     {
       "doel": "Het algoritme dat in de AI-tool wordt gebruikt ondersteunt twee hoofddoelen met de volgende impact: 1. Efficiëntere en betere matching: Het algoritme helpt bij het realiseren van snellere en betere matches door kandidaten te koppelen aan banen die aansluiten op hun mogelijkheden en competenties, waarbij hun vaardigheden, eigenschappen, interesses en aandachtspunten m.b.t. werk de basis vormen en niet alleen werkervaring of diploma's. 2. Inclusie en eerlijkheid: Het systeem is ontworpen om bias te minimaliseren en gelijke kansen te bieden, waarbij transparantie en uitlegbaarheid worden geboden, waar dat in het huidige handmatige proces niet altijd transparant te maken is (zoals onbewuste vooroordelen die een rol kunnen spelen). De impact voor een werkzoekende kan ook leiden tot uitsluiting of discriminatie, dit is afhankelijk van hoe het algoritme is ingericht. Om eventuele uitsluiting of discriminatie te signaleren en te voorkomen zijn een aantal maatregelen ingeregeld zoals bias-monitoring, consulenten zijn getraind om bias te onderzoeken en te herkennen, consulenten passen altijd handmatige validatie toe, er is een feedback mechanisme ingeregeld, consulenten zijn geïnstrueerd hoe zij gesignaleerde bias kunnen doorgeven en de werking van het algoritme is geanalyseerd door de FG en de CISO van Werkse!.",
-      "geregistreerd": "2026-05-13",
+      "geregistreerd": "2026-12-09",
       "id": "51854182",
       "impactassessment": "Ja",
-      "juridische_basis": "De gemeente is wettelijk verplicht om werkzoekenden, met een afstand tot de arbeidsmarkt, te ondersteunen bij het vinden van passend werk op basis van de Participatiewet (hoofdstuk 2 art. 7, 8a, 9) en de AVG (art. 6.1)",
+      "juridische_basis": "Werkse! is een onderdeel van de gemeente Delft. Werkse! helpt mensen die moeilijk een baan kunnen vinden. Dit doen ze volgens de Participatiewet. Deze wet zorgt ervoor dat iedereen een kans krijgt op werk.",
       "organisatie": "Gemeente Delft",
       "status": "in_gebruik",
       "title": "Werkzoekenden matchen met vacatures",
@@ -16621,6 +16669,18 @@
       "url": "https://algoritmes.overheid.nl/nl/algoritme/84811514"
     },
     {
+      "doel": "De politie gebruikt EnhanceOCR voor kentekens die op foto's en video's te onduidelijk zijn. Het doel is om sneller een richting te vinden bij een incident of in een opsporingsonderzoek. Met de uitkomst van EnhanceOCR kan de politie uit een andere databron gegevens van een voertuig opvragen. Die gegevens geven richting aan het onderzoek. Burgers en bedrijven gebruiken de tool niet zelf. Alleen de politie werkt ermee.",
+      "geregistreerd": "2026-12-09",
+      "id": "84813422",
+      "impactassessment": "Onbekend",
+      "juridische_basis": "De politie gebruikt EnhanceOCR om haar taak uit te voeren. Die taak staat in artikel 3 van de Politiewet. De politie mag strafbare feiten opsporen. Dat staat in artikel 141 van het Wetboek van Strafvordering (Sv). De politie verwerkt gegevens op basis van artikel 8 en artikel 9 van de Wet politiegegevens (Wpg). Die wet regelt onder andere welke persoonsgegevens de politie mag gebruiken en hoe. Bijvoorbeeld bij het handhaven van de openbare orde.",
+      "organisatie": "Politie",
+      "status": "in_gebruik",
+      "title": "EnhanceOCR",
+      "toegevoegd": "2026-12-10",
+      "url": "https://algoritmes.overheid.nl/nl/algoritme/84813422"
+    },
+    {
       "doel": "De Belastingdienst houdt toezicht op een juiste en volledige aangifte en afdracht van de loonheffingen. Loonheffingen zijn belastingen en premies die inhoudingsplichtigen (zoals werkgever, pensioenfonds of uitkeringsinstantie) inhouden op (loonbelasting en premie volksverzekeringen) en betalen over (premies werknemersverzekeringen en de inkomensafhankelijke bijdrage zorgverzekeringswet) het loon van hun werknemers. Het algoritme VPGA helpt de medewerkers van de Belastingdienst bij het toezicht houden op de juiste naleving van de voor de loonheffingen relevante wetgeving. Een verklaring geen privégebruik auto kan worden aangevraagd door een werknemer als voldaan wordt aan de voorwaarden. Het algoritme VPGA is bedoeld om bij gebruik van de verklaring geen privégebruik auto de ten onrechte achterwege gelaten bijtelling privégebruik auto te kunnen detecteren. Door het algoritme worden verschillende soorten gegevens gecombineerd om indicaties op te sporen van situaties waar er sprake kan zijn van ten onrechte achterwege gelaten bijtelling privégebruik auto en daarmee te weinig ingehouden en afgedragen loonheffingen. Het algoritme detecteert het fiscaal niet logisch te verklaren gegeven dat binnen het kalenderjaar een periode sprake is van bijtelling privégebruik auto en er een periode is van geen bijtelling in verband met het gebruik van een verklaring geen privégebruik auto. Een periode van wel bijtellen betekent dat kennelijk niet voor het gehele kalenderjaar bewijs kan worden geleverd dat niet meer dan 500 kilometer voor privédoeleinden is gereden. De bijtelling privégebruik auto is dan voor het gehele kalenderjaar van toepassing, ook voor de periode van verklaringhouderschap. De behandelaar gebruikt de uitkomsten van het algoritme bij het houden van toezicht op de juiste naleving van regels uit de relevante wetgeving bij het gebruik van de verklaring geen privégebruik auto. De behandelaar neemt contact op met de inhoudingsplichtige met het verzoek om een toelichting. Wanneer uit dit contact blijkt dat terecht de bijtelling achterwege is gelaten wordt het onderzoek gesloten. Wanneer uit dit onderzoek volgt dat het bewijs ontbreekt dat op kalenderjaarbasis voor niet meer dan 500 kilometer voor privédoeleinden is gereden, wordt een naheffingsaanslag loonheffingen opgelegd",
       "geregistreerd": "2025-02-05",
       "id": "84874229",
@@ -20269,7 +20329,7 @@
       "url": "https://algoritmes.overheid.nl/nl/algoritme/99734350"
     }
   ],
-  "count": 1689,
-  "fetched_at": "2026-12-09T06:22:16Z",
+  "count": 1694,
+  "fetched_at": "2026-12-10T06:22:37Z",
   "source_url": "https://algoritmes.overheid.nl/api/algoritme/NLD"
 }
