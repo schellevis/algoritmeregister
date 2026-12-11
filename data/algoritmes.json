@@ -4897,6 +4897,18 @@
       "url": "https://algoritmes.overheid.nl/nl/algoritme/33885810"
     },
     {
+      "doel": "De vingerafdrukscanner gebruikt algoritmes om te controleren of de vingerafdruk duidelijk genoeg is voor de chip in het paspoort.",
+      "geregistreerd": "2026-11-18",
+      "id": "33891255",
+      "impactassessment": "Ja",
+      "juridische_basis": "De verplichting komt voort uit de Europese Paspoortverordening (EG) nr. 2252/2004 en is in Nederland verankerd in de Paspoortwet (artikel 3 en artikel 65) en het Paspoortbesluit.",
+      "organisatie": "Gemeente Montfoort",
+      "status": "in_gebruik",
+      "title": "Vingerafdrukscanner",
+      "toegevoegd": "2026-12-11",
+      "url": "https://algoritmes.overheid.nl/nl/algoritme/33891255"
+    },
+    {
       "doel": "Als er in de openbare ruimte iets gerepareerd of opgeruimd moet worden, dan kan dat bij de gemeente worden gemeld via Signalen, het online meldingensysteem. Ook een gevaarlijke verkeerssituatie of overlast situatie kan gemeld worden. Het algoritme verwerkt teksten uit de melding en plaatst de medling in de juiste categorie (voor afhandeling door het juiste team van de gemeente).",
       "geregistreerd": "2025-08-12",
       "id": "33893596",
@@ -7931,6 +7943,18 @@
       "title": "Risicomodel prioritering milieutoezicht",
       "toegevoegd": "2026-05-13",
       "url": "https://algoritmes.overheid.nl/nl/algoritme/45991543"
+    },
+    {
+      "doel": "Het doel van de e-diensten met het onderliggende algoritme is inwoners en ondernemers maximaal ondersteunen/begeleiden bij een digitale aanvraag. Daardoor kan deze aanvraag juist en volledig worden ingediend. Het algoritme controleert verschillende gegevens van de inwoner. Als er geen aanvullende gegevens nodig zijn van de inwoner en er geen handmatige acties of controles van de gemeente zijn vereist (zoals bijvoorbeeld ondertekening) om de aanvraag te verwerken, dan kan deze verwerkt worden zonder tussenkomst van een burgerzakenmedewerker. Zijn er wel aanvullende gegevens, controles of acties nodig, dan komt de aanvraag/aangifte altijd terecht in een werklijst. Daar wordt deze gecontroleerd door een burgerzakenmedewerker. Het algoritme kan alleen automatisch een aanvraag/aangifte goedkeuren. Een aanvraag/aangifte afkeuren kan alleen de burgerzakenmedewerker. De impact is dat een dergelijke aanvraag efficiënt kan worden afgehandeld door de gemeente; een inwoner/bedrijf heeft namelijk diverse stappen (werkzaamheden) al uitgevoerd, waardoor de ambtenaar meer tijd overhoudt voor de bijzondere en/of ingewikkelde aangiften/aanvragen die de gemeente ontvangt. In een aantal gevallen kan deze aanvraag zelfs volledig automatisch worden verwerkt. De kwaliteit van de dienstverlening gaat door deze diensten omhoog, net als de kwaliteit van de gegevens in de BRP.",
+      "geregistreerd": "2026-12-10",
+      "id": "46123653",
+      "impactassessment": "Onbekend",
+      "juridische_basis": "Wet basisregistratie personen Wet rechten burgerlijke stand",
+      "organisatie": "Gemeente Oisterwijk",
+      "status": "in_gebruik",
+      "title": "iBurgerzaken e-diensten",
+      "toegevoegd": "2026-12-11",
+      "url": "https://algoritmes.overheid.nl/nl/algoritme/46123653"
     },
     {
       "doel": "De anonimiseringssoftware wordt ingezet om documenten die de gemeente publiceert sneller en beter te anonimiseren. Zo voorkomen we datalekken en dragen we bij aan een betere bescherming van de AVG-rechten van betrokkenen.",
@@ -12073,6 +12097,18 @@
       "url": "https://algoritmes.overheid.nl/nl/algoritme/63398393"
     },
     {
+      "doel": "Doel: Het algoritme levert een bijdrage aan door verzenders van een e-mail te attenderen op gevoelige informatie en aan te moedigen deze informatie vervolgens veilig te verzenden. Als zij hiervoor kiezen dan wordt de e-mail beveiligd met encryptie, tweefactorauthenticatie voor de ontvanger, intrekmogelijkheid en logging.",
+      "geregistreerd": "2026-12-09",
+      "id": "63428360",
+      "impactassessment": "Ja",
+      "juridische_basis": "De belangrijkste wet voor het veilig verzenden van e-mails is de Algemene Verordening Gegevensbescherming (AVG). Deze wet zegt dat organisaties goede maatregelen moeten nemen als ze persoonsgegevens versturen.",
+      "organisatie": "Gemeente Montfoort",
+      "status": "in_gebruik",
+      "title": "Veilig versturen van e-mail",
+      "toegevoegd": "2026-12-11",
+      "url": "https://algoritmes.overheid.nl/nl/algoritme/63428360"
+    },
+    {
       "doel": "De anonimiseringssoftware wordt ingezet om documenten die de gemeente publiceert sneller en beter te anonimiseren. Zo voorkomen we datalekken en dragen we bij aan een betere bescherming van de AVG-rechten van betrokkenen.",
       "geregistreerd": "2024-09-30",
       "id": "63464375",
@@ -12805,6 +12841,18 @@
       "url": "https://algoritmes.overheid.nl/nl/algoritme/65735246"
     },
     {
+      "doel": "De anonimiseringssoftware wordt ingezet om documenten die de gemeente publiceert sneller en beter te anonimiseren. Zo voorkomen we datalekken en dragen we bij aan een betere bescherming van de AVG-rechten van betrokkenen.",
+      "geregistreerd": "2026-12-10",
+      "id": "65875416",
+      "impactassessment": "Onbekend",
+      "juridische_basis": "1. WOO 2. WDO 3. UAVG 4. WEP 5. WDO",
+      "organisatie": "Gemeente Nieuwkoop",
+      "status": "in_gebruik",
+      "title": "Anonimiseren",
+      "toegevoegd": "2026-12-11",
+      "url": "https://algoritmes.overheid.nl/nl/algoritme/65875416"
+    },
+    {
       "doel": "Handhaving betaald parkeren & parkeren met parkeervergunning of -ontheffing De scanauto maakt foto’s van het kenteken van het motorvoertuig en controleert het parkeerrecht in het Nationaal Parkeer Register (NPR) en de lijst van voertuigen met ontheffing (hierna: whitelist) van ARS T&TT. In deze registers staan de betalingen van parkeergelden geregistreerd en welke kentekens beschikken over een parkeervergunning of -ontheffing. Wanneer uit het NPR blijkt dat er geen geldig parkeerrecht aanwezig is, wordt de foto doorgestuurd naar de gemeente Breda. Een toezichthouder controleert deze foto dan. Wanneer er sprake is van een overtreding ontvang je van Invoned binnen 2 weken een naheffingsaanslag voor het parkeren zonder parkeerrecht. Handhaving foutparkeren De scanauto maakt foto’s van het kenteken van het motorvoertuig dat zich op de stoep bevindt en controleert in de whitelist van ARS T&TT of deze een ontheffing heeft voor het verbod op stilstaan op de stoep. Wanneer uit de whitelist blijkt dat er geen ontheffing aanwezig is wordt de foto doorgestuurd naar de gemeente Breda. Een Buitengewoon Opsporingsambtenaar (BOA) controleert vervolgens deze foto. Wanneer er sprake is van een overtreding ontvang je binnen 3 weken een verkeersboete die verstuurd wordt vanuit het Centraal Justitieel Incassobureau (CJIB).",
       "geregistreerd": "2026-06-30",
       "id": "65888360",
@@ -12815,6 +12863,18 @@
       "title": "Scanauto",
       "toegevoegd": "2026-07-01",
       "url": "https://algoritmes.overheid.nl/nl/algoritme/65888360"
+    },
+    {
+      "doel": "Het doel van het algoritme is het anonimiseren van privacygevoelige informatie in informatieobjecten. Hierdoor wordt de persoonlijke informatie beschermd en blijft de privacy van individuen gewaarborgd.",
+      "geregistreerd": "2026-12-10",
+      "id": "65926332",
+      "impactassessment": "Onbekend",
+      "juridische_basis": "Wet open overheid Wet elektronische publicaties",
+      "organisatie": "Gemeente Oisterwijk",
+      "status": "in_gebruik",
+      "title": "Anonimiseren",
+      "toegevoegd": "2026-12-11",
+      "url": "https://algoritmes.overheid.nl/nl/algoritme/65926332"
     },
     {
       "doel": "Efficient en uniform behandelen van en besluiten op aanvragen, mutaties en heronderzoeken voor bijstand, bijzondere bijstand, IIT, verhaal op onderhoudsplichtigen en terugvordering van te veel ontvangen bijstand. Het algoritme wordt ingezet in een applicatie voor inwoners van de ca. 80 aangesloten gemeenten en controleert gedurende het proces of wordt voldaan aan verschillende (wettelijke) criteria . De consulent krijgt gedurende de hele behandeling de mogelijkheid om af te wijken van de voorgestelde keuzes van het kennissysteem.",
@@ -14593,6 +14653,18 @@
       "url": "https://algoritmes.overheid.nl/nl/algoritme/75381745"
     },
     {
+      "doel": "Het doel van dit algoritme is om er aan bij te dragen dat informatie die wordt verzonden per e-mail op de juiste wijze wordt beveiligd. Ofwel: niet met te weinig beveiligingsmaatregelen, maar ook niet met te veel. Het algoritme levert hier een bijdrage aan door verzenders van een e-mail te attenderen op gevoelige informatie en aan te moedigen deze informatie vervolgens veilig te verzenden. Als zij hiervoor kiezen dan wordt de e-mail beveiligd met encryptie, tweefactorauthenticatie voor de ontvanger, intrekmogelijkheid en logging. Dit zorgt ervoor dat gevoelige informatie wordt beveiligd, terwijl ongevoelige informatie toegankelijk is zonder extra frictie voor de ontvanger. Het algoritme heeft alleen impact op het proces van het verzenden van e-mails en raakt niet aan de materiële rechtspositie van burgers of bedrijven.",
+      "geregistreerd": "2026-12-10",
+      "id": "75388632",
+      "impactassessment": "Onbekend",
+      "juridische_basis": "",
+      "organisatie": "Gemeente Nieuwkoop",
+      "status": "in_gebruik",
+      "title": "Zivver",
+      "toegevoegd": "2026-12-11",
+      "url": "https://algoritmes.overheid.nl/nl/algoritme/75388632"
+    },
+    {
       "doel": "De uitkomsten van het algoritme helpen bij de ontwikkeling van een meerjaren onderhoudsplanning voor provinciale wegen. Het is nu nog een pilot. Het model voorspelt in bepaalde jaren wanneer een weg onder bepaalde drempelwaardes komt. Dit is een signaal dat er onderhoud moet plaatsvinden. Het einddoel is om proactieve wegonderhoud uit te voeren. Het algoritme helpt om een betere meerjarenonderhoudsplanning te maken voor de wegen. Daardoor heb je in theorie minder kans op onnodig onderhoud. Het onderhoud doe je alleen waar het nodig is en op het juiste moment. Bij een perfecte werking van het algoritme is er ook minder onverwacht onderhoud. Het voordeel voor weggebruikers is dat de kwaliteit van de wegen hoger is. Hiermee kunnen ongevallen worden voorkomen. Het onderhoud wordt tijdig gerealiseerd.",
       "geregistreerd": "2024-11-08",
       "id": "75393739",
@@ -16223,6 +16295,18 @@
       "title": "Sociaal Domein: eDiensten voor aanvragen",
       "toegevoegd": "2026-05-13",
       "url": "https://algoritmes.overheid.nl/nl/algoritme/82933890"
+    },
+    {
+      "doel": "Medewerkers van Gemeente Nieuwkoop kunnen Copilot Chat gebruiken voor veel verschillende taken. Je kunt de tool bijvoorbeeld vragen stellen, teksten of plaatjes laten maken, en teksten laten vertalen of samenvatten. Dit helpt om het dagelijkse werk sneller en makkelijker te doen. Ook leer je door het gebruik van Copilot Chat meer over hoe kunstmatige intelligentie (AI) werkt. Het is wel belangrijk dat medewerkers goed letten op de risico's van deze AI-hulpmiddelen. De gemeente ziet de voordelen van AI en volgt de ontwikkelingen op de voet. We willen graag gebruikmaken van deze nieuwe techniek, maar dat moet wel veilig en verstandig gebeuren. Daarom heeft de gemeente duidelijke huisregels gemaakt en werkt de gemeente aan de AI-geletterdheid van de medewerkers.",
+      "geregistreerd": "2026-12-10",
+      "id": "82972934",
+      "impactassessment": "Onbekend",
+      "juridische_basis": "De Europese AI-verordening (EU AI Act) De Algemene Verordening Gegevensbescherming (AVG)",
+      "organisatie": "Gemeente Nieuwkoop",
+      "status": "in_gebruik",
+      "title": "Microsoft 365 Copilot Chat",
+      "toegevoegd": "2026-12-11",
+      "url": "https://algoritmes.overheid.nl/nl/algoritme/82972934"
     },
     {
       "doel": "Het doel van dit algoritme is om de kwaliteit van het zoekproces in de Beheervoorziening BSN zo hoog mogelijk te maken. De Beheervoorziening BSN biedt meerdere diensten waarbij gezocht moet worden naar de juiste persoon: UC12 Match identificerende gegevens (In de BRP bekend onder de naam Presentievraag); UC23 Opvragen BSN op basis van identificerende gegevens UC35 Opvragen BSN t.b.v. schoning en initiële vulling UC37 Verwerken bulkvraag Bij al deze diensten is het belangrijk dat de juiste persoon gevonden wordt als die in de Beheervoorziening BSN geregistreerd is. Het algoritme implementeert een vorm van 'intelligent' zoeken, waarbij naast het 1-op-1 zoeken met de ingevoerde gegevens ook een aantal bewerkingen op de ingevoerde gegevens uitgevoerd worden alvorens te zoeken. Dit verhoogt dat kans dat de gezochte persoon gevonden wordt als die in de database aanwezig is (vermindert de vals-negatieven). Tegelijkertijd zorgt het algoritme ervoor dat de kans zo klein is dat de verkeerde persoon gewonden wordt (vermindert de vals-positieven).",
@@ -20329,7 +20413,7 @@
       "url": "https://algoritmes.overheid.nl/nl/algoritme/99734350"
     }
   ],
-  "count": 1694,
-  "fetched_at": "2026-12-10T06:22:37Z",
+  "count": 1701,
+  "fetched_at": "2026-12-11T06:22:04Z",
   "source_url": "https://algoritmes.overheid.nl/api/algoritme/NLD"
 }
