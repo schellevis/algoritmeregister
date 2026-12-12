@@ -7046,7 +7046,7 @@
     },
     {
       "doel": "Met de inzet van het algoritme wordt het nemen van een besluit versneld, zodat zo veel mogelijk ondernemers op tijd subsidie kunnen krijgen. Het algoritme versnelt de besluitvorming voor de toekenning van een tegemoetkoming en het geeft een risicoduiding voor de handmatige stroom.",
-      "geregistreerd": "2025-02-13",
+      "geregistreerd": "2026-12-10",
       "id": "42464349",
       "impactassessment": "Ja",
       "juridische_basis": "Het algoritme wordt ingezet voor taken uit de Regeling Tegemoetkoming Energiekosten.",
@@ -11678,7 +11678,7 @@
     },
     {
       "doel": "Met de inzet van het algoritme wordt het nemen van een besluit versneld, zodat zo veel mogelijk ondernemers op tijd liquiditeitssteun kunnen krijgen. Het algoritme versnelt de besluitvorming voor de toekenning van een tegemoetkoming en het geeft een risico duiding voor de handmatige stroom.",
-      "geregistreerd": "2025-03-26",
+      "geregistreerd": "2026-12-10",
       "id": "62129549",
       "impactassessment": "Onbekend",
       "juridische_basis": "De Tweede Kamer is over de grotendeels geautomatiseerde uitvoering geinformeerd middels de volgende voortgangsrapportage, zie: https://www.rijksoverheid.nl/documenten/kamerstukken/2021/03/22/voortgangsrapportage-tvl",
@@ -20414,6 +20414,6 @@
     }
   ],
   "count": 1701,
-  "fetched_at": "2026-12-11T06:22:04Z",
+  "fetched_at": "2026-12-12T06:19:58Z",
   "source_url": "https://algoritmes.overheid.nl/api/algoritme/NLD"
 }
