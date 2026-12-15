@@ -16849,6 +16849,18 @@
       "url": "https://algoritmes.overheid.nl/nl/algoritme/84974714"
     },
     {
+      "doel": "De speech-to-text oplossing wordt ingezet ter ondersteuning van gesprekken tussen medewerkers van de gemeente en inwoners die een melding doen voor een voorziening binnen de Wet maatschappelijke ondersteuning (Wmo). Tijdens deze gesprekken wordt met behulp van spraakherkenning en taaltechnologie een transcript en samenvatting van het gesprek opgesteld. Het doel van deze oplossing is om medewerkers beter te ondersteunen bij verslaglegging en dossiervorming. Door het automatisch vastleggen en samenvatten van gesprekken hoeft de medewerker minder tijd te besteden aan het maken van aantekeningen tijdens het gesprek zelf. Hierdoor ontstaat meer ruimte voor persoonlijke aandacht, actief luisteren en een betere interactie met de inwoner. Daarnaast draagt de oplossing bij aan een meer volledige en consistente verslaglegging. Belangrijke informatie uit het gesprek kan hierdoor beter worden vastgelegd, wat helpt bij een zorgvuldige beoordeling van de hulpvraag en het bieden van passende ondersteuning aan inwoners. De uiteindelijke beoordeling en besluitvorming blijft altijd de verantwoordelijkheid van de medewerker van de gemeente. Inwoners komen met deze oplossing in aanraking wanneer zij een gesprek voeren met een medewerker van de gemeente in het kader van een Wmo-melding of ondersteuningsvraag. De medewerker informeert de inwoner vooraf over het gebruik van de oplossing tijdens het gesprek.",
+      "geregistreerd": "2026-12-14",
+      "id": "85117248",
+      "impactassessment": "Ja",
+      "juridische_basis": "De AI-oplossing wordt ingezet binnen het proces van de Wet maatschappelijke ondersteuning 2015 (Wmo 2015). Deze wet verplicht gemeenten om inwoners te ondersteunen bij het zo lang mogelijk zelfstandig kunnen wonen en deelnemen aan de samenleving. Gemeenten hebben binnen deze wet de taak om meldingen van inwoners te onderzoeken en, waar nodig, passende ondersteuning of voorzieningen te organiseren. In het kader van deze wettelijke taak voeren medewerkers van de gemeente gesprekken met inwoners om hun ondersteuningsvraag en persoonlijke situatie in kaart te brengen. De verslaglegging van deze gesprekken maakt onderdeel uit van het uitvoeringsproces van de Wmo. De AI-oplossing wordt hierbij uitsluitend gebruikt als ondersteunend hulpmiddel voor het vastleggen en samenvatten van gesprekken. De verwerking van persoonsgegevens binnen dit proces vindt plaats op basis van de Algemene Verordening Gegevensbescherming (AVG). De gemeente verwerkt persoonsgegevens omdat dit noodzakelijk is voor het uitvoeren van een wettelijke taak van algemeen belang, namelijk het uitvoeren van de Wmo 2015. Daarbij kunnen ook bijzondere persoonsgegevens worden verwerkt, zoals gegevens over gezondheid of persoonlijke omstandigheden, voor zover dit noodzakelijk is om passende ondersteuning te kunnen bieden. De inzet van de AI oplossing verandert niets aan de verantwoordelijkheden van de gemeente of haar medewerkers. Het algoritme ondersteunt uitsluitend bij verslaglegging en heeft geen zelfstandige rol in besluitvorming over inwoners of voorzieningen. De uiteindelijke beoordeling en besluitvorming blijft altijd bij een medewerker van de gemeente liggen.",
+      "organisatie": "Gemeente Den Haag",
+      "status": "in_gebruik",
+      "title": "Transcriptie en samenvatting in het kader van WMO gesprekken",
+      "toegevoegd": "2026-12-15",
+      "url": "https://algoritmes.overheid.nl/nl/algoritme/85117248"
+    },
+    {
       "doel": "Het doel van Winter Controle is om de gladheidsbestrijding zo efficiënt mogelijk te laten verlopen, meer inzicht te krijgen in de gladheidsbestrijding, en door efficiënter te strooien de milieu- en natuurbelasting te verminderen.",
       "geregistreerd": "2025-03-05",
       "id": "85127513",
@@ -20413,7 +20425,7 @@
       "url": "https://algoritmes.overheid.nl/nl/algoritme/99734350"
     }
   ],
-  "count": 1701,
-  "fetched_at": "2026-12-12T06:19:58Z",
+  "count": 1702,
+  "fetched_at": "2026-12-15T06:22:04Z",
   "source_url": "https://algoritmes.overheid.nl/api/algoritme/NLD"
 }
