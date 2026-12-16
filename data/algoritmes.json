@@ -674,7 +674,7 @@
     },
     {
       "doel": "Sommige straten, stegen of pleinen zijn afgesloten met elektrische, verzinkbare paaltjes (vezip), slagbomen of uitneembare palen. Om het gebied in te mogen rijden hebt u een ontheffing nodig en soms ook een pasje.",
-      "geregistreerd": "2025-09-10",
+      "geregistreerd": "2026-12-14",
       "id": "14365850",
       "impactassessment": "Onbekend",
       "juridische_basis": "",
@@ -1142,7 +1142,7 @@
     },
     {
       "doel": "Drukte in de openbare ruimte is al jaren een probleem in Amsterdam. Sinds de coronapandemie is het alleen maar belangrijker geworden om een goed beeld te hebben van de drukte in de stad. Druktebeeld is een webapp, die een beeld geeft van de actuele drukte in de stad door verschillende informatiebronnen samen te brengen. Het laat bijvoorbeeld zien hoeveel bezoekers er op een locatie zijn of welke parkeerplaatsen in gebruik zijn. Om dit beeld te krijgen, maken we gebruik van de locatiegegevens van de bezoekers via bijvoorbeeld de webapp Weeronline. Druktebeeld is bedoeld om het publiek te informeren over de drukte in de openbare ruimte. Mensen kunnen zien hoe druk het ergens is, en er vervolgens voor kiezen om er op een rustiger moment naartoe te gaan, of om een andere route te nemen. Bovendien helpt Druktebeeld de gemeente bij het managen van drukte als dat nodig is. Gelijkheid en rechtvaardigheid De modellen van Druktebeeld gaan alleen over aantallen personen en auto’s, niet over persoonlijke kenmerken. We hebben de invoergegevens voor het voorbijgangermodel (CMSA-tellingen) onderzocht. Dit heeft geen vooroordelen op basis van ras of geslacht aangetoond. Het algoritme wordt getraind met allerlei afbeeldingen zonder rekening te houden met het ras of geslacht van de mensen in die afbeeldingen. Het algoritme telt alleen het aantal hoofden. De invoergegevens van het vertoningsmodel (Resono-tellingen) zijn gebaseerd op gps-locaties van een app-gebruikersgroep. Er worden dus alleen locaties van de aanwezige mensen gebruikt. Dit zal een vertekening in de telling geven, met name per land van herkomst, maar mogelijk ook bijvoorbeeld naar geslacht of leeftijd. Omdat deze persoonskenmerken niet door Resono worden verzameld, kunnen we niet precies zeggen hoe groot het effect hiervan is. Er wordt geen gebruik gemaakt van MAC-adressen. Toen we begonnen met de ontwikkeling van de webapp hebben we belanghebbenden (publiek en medewerkers van de gemeente) gevraagd naar hun behoeften. Belanghebbenden kunnen ook deelnemen door in de webapp aan te geven of de drukte-indicatie hun eigen ervaring/interpretatie van drukte weergeeft. Daarnaast hebben we een apart kanaal ontwikkeld voor het crowdmanagementteam van de gemeente om ons uitgebreidere feedback te sturen. De resultaten van de modellen zijn te bekijken in de Druktebeeld-webapp. Deze app is nog niet volledig geschikt voor beperkingen zoals kleurenblindheid en analfabetisme, en is alleen beschikbaar in het Nederlands.",
-      "geregistreerd": "2026-03-26",
+      "geregistreerd": "2026-12-14",
       "id": "16268148",
       "impactassessment": "Ja",
       "juridische_basis": "",
@@ -1778,7 +1778,7 @@
     },
     {
       "doel": "Directie Ingenieursbureau, specifiek Lead Buyer Fysiek, gebruikt voor het maken van een probabilistische doorrekening van een raming een externe internetsite, die een Monte Carlo simulatie uitvoert op de input van de raming. De output bestaat uit een waarde voor de betrouwbaarheid van de raming en een top 10 van onderdelen die de hoogste bijdrage hieraan leveren. De Monte Carlo Methodiek is gebaseerd op een algoritme. De beschrijving van de methodiek luidt: Monte Carlo methods, or Monte Carlo experiments, are a broad class of computational algorithms that rely on repeated random sampling to obtain numerical results. The underlying concept is to use randomness to solve problems that might be deterministic in principle. They are often used in physical and mathematical problems and are most useful when it is difficult or impossible to use other approaches. Monte Carlo methods are mainly used in three problem classes: optimization, numerical integration, and generating draws from a probability distribution. De gebruikte internetsite werkt met geautomatiseerde Monte Carlo algoritmen en genereert informatie die wordt ingezet in de besluitvorming over de kredieten.",
-      "geregistreerd": "2025-10-09",
+      "geregistreerd": "2026-12-14",
       "id": "19578675",
       "impactassessment": "Onbekend",
       "juridische_basis": "",
@@ -2402,7 +2402,7 @@
     },
     {
       "doel": "Bijna alle informatie van de gemeente en de GGD is schriftelijk en in het Nederlands. Hierdoor komt veel belangrijke gemeentelijke informatie onvoldoende bij doelgroepen die geen Nederlands spreken en/of laaggeletterd zijn. We kunnen de communicatie verbeteren als we de informatie in hun eigen taal’ aanbieden en niet als tekst maar in een video. Op de website en in andere kanalen. Uit onderzoek blijkt dat video het middel met de hoogste informatieoverdracht is. Om de informatieoverdracht te verbeteren, hebben we in het EU-project CommuniCity een pilot gedaan waarin informatieve teksten over vaccinaties met behulp van AI zijn omgezet in video's in drie talen. In deze video's spreekt een mensgelijkende avatar de tekst uit. Ze, zijn te bekijken op de vaccinatiepagina van de GGD. De eerste resultaten zijn veelbelovend, de video’s worden veel bekeken. Laagdrempelig informatie over brengen bij anderstaligen en laaggeletterden. > betere informatie overdracht. Snel video’s in verschillende talen maken zonder hoge kosten. Multifunctioneel inzetbaar",
-      "geregistreerd": "2026-07-02",
+      "geregistreerd": "2026-12-14",
       "id": "23372779",
       "impactassessment": "Ja",
       "juridische_basis": "",
@@ -3806,12 +3806,12 @@
     },
     {
       "doel": "Het algoritme is ontwikkeld om medewerkers te ondersteunen bij het verwerken van kwijtscheldingsaanvragen. In sommige gevallen vraagt de gemeente aanvullende informatie op om een verzoek tot kwijtschelding te kunnen beoordelen. Het algoritme helpt om alle benodigde informatie uit de toegestuurde documenten te halen en overzichtelijk te presenteren aan medewerkers. Medewerkers controleren de gegevens en nemen de uiteindelijke beslissing of de gemeentelijke belastingen worden kwijtgescholden. De inzet van het algoritme heeft als impact dat medewerkers efficiënter kunnen werken, omdat zij minder tijd kwijt zijn aan het handmatig verzamelen en ordenen van informatie. Voor burgers betekent dit dat hun aanvragen sneller en nauwkeuriger worden verwerkt, wat kan bijdragen aan een betere dienstverlening. Het algoritme beoordeelt de aanvragen niet, maar ondersteunt het proces door overzicht en snelheid te bieden.",
-      "geregistreerd": "2026-09-14",
+      "geregistreerd": "2026-12-14",
       "id": "28751641",
       "impactassessment": "Ja",
       "juridische_basis": "De wettelijke basis voor het proces van kwijtschelding van gemeentelijke belastingen is vastgelegd in de Invorderingswet 1990 en het daarbij behorende Uitvoeringsbesluit Invorderingswet 1990. Deze wet- en regelgeving bepaalt onder welke voorwaarden burgers in aanmerking kunnen komen voor kwijtschelding van gemeentelijke belastingen, zoals de afvalstoffenheffing of rioolheffing. Gemeenten zijn verplicht om verzoeken tot kwijtschelding te beoordelen op basis van de financiële situatie van de aanvrager. Het algoritme wordt gebruikt als hulpmiddel in dit proces: informatie uit toegestuurde documenten halen. De uiteindelijke beslissing is gebaseerd op de wettelijke kaders en wordt genomen door een medewerker.",
       "organisatie": "Gemeente Amsterdam",
-      "status": "ontwikkeling",
+      "status": "in_gebruik",
       "title": "Informatieverwerking Kwijtscheldingsaanvragen",
       "toegevoegd": "2026-05-13",
       "url": "https://algoritmes.overheid.nl/nl/algoritme/28751641"
@@ -4010,7 +4010,7 @@
     },
     {
       "doel": "Doel: Om snel en correct de inkomensklasse (en de inkomenssoort en het totaalloon) van de aanvrager in een huishouden (in combinatie met de eventueel aanwezige partner in het huishouden) te bepalen bij een ingediende aanvraag voor een of meer Armoedevoorziening(en) voor een bepaald jaar, om te bepalen of de inkomensklasse voldoet aan de inkomenstoets (percentage van het WML voor het betreffende refertejaar), die voor de betreffende Armoedevoorziening geldt. Werking: Het algoritme berekent ‘onder water’ - via een technische koppeling tussen Suwinet en het automatiseringssysteem ZorgNed van de afdeling Armoedevoorzieningen, en op basis van de gegevens uit Suwinet, op basis van BSN - de betreffende jaarinkomsten uit arbeid en/of uitkering(en) van de individuele geselecteerde persoon, die een aanvraag heeft ingediend (met eventueel een partner als medeondertekenaar, en dan ook diens inkomen meebepaald) voor een of meer Armoedevoorziening(en) voor een bepaald jaar. Deze jaarinkomsten mogen in het betreffende refertejaar niet hoger zijn dan een voor Armoedevoorzieningen gestelde inkomensnorm op basis van het betreffende WML. Het resultaat van de berekening is het betreffende jaarinkomen middels de inkomensklasse waarin dat jaarinkomen valt ten opzichte van de betreffende WML, dus als een berekende percentageklasse ten opzichte van die WML. Behalve de Inkomensklasse wordt ook de inkomenssoort weergegeven. De samenstellende inkomenscomponenten en de onderlinge hoogte van de componenten geven een omschrijving van de inkomenssituatie, bijvoorbeeld: Inkomenssoort = ‘Inkomen uit werk’, ‘Uitkering’, ‘Samengesteld inkomen’, en dergelijke. Deze omschrijving wordt op dezelfde wijze (rekenkundig de grootste inkomenscomponent) bepaald als bij de handmatige opvraging. De inkomenssoort geeft de behandelaar nader inzicht in de inkomenssituatie van het betreffende huishouden. Deze informatie is nodig voor het bepalen van 'zekere' en 'onzekere' minima. Ook kan dit gegeven gebruikt worden ten behoeve van het bereik van de doelgroep. Deze informatie is nodig voor het bepalen van 'zekere' en 'onzekere' minima. Ook kan dit gegeven gebruikt worden ten behoeve van het bereik van de doelgroep.",
-      "geregistreerd": "2026-07-02",
+      "geregistreerd": "2026-12-14",
       "id": "29355466",
       "impactassessment": "Ja",
       "juridische_basis": "Uitvoering wettelijke taken, zoals Participatiewet (Pwet), Wet maatschappelijke ondersteuning (Wmo) en Gemeentewet (GW). Zie relevante DPIA Armoedevoorzieningen en/of verwerkingen.",
@@ -4082,7 +4082,7 @@
     },
     {
       "doel": "Civinc is een nieuwe toepassing waarmee medewerkers op een veilige manier van gedachten wisselen over belangrijke organisatievraagstukken met collega’s die een ander perspectief hebben . Dit gebeurt in anonieme 1-op-1 chatgesprekken. In afgebakende sessies kunnen medewerkers met uiteenlopende perspectieven op grote schaal met elkaar in gesprek worden gebracht, zonder sociale wenselijkheid of groepsdruk. Enerzijds geeft de toepassing grote groepen medewerkers een stem en stelt de organisatie in staat om op een veilige en inclusieve manier belangrijke (en soms gevoelige) thema’s bespreekbaar te maken. Anderzijds geeft de toepassing inzicht in het sentiment van medewerkers, zodat de organisatie voeling houdt met wat er leeft en zo ‘blinde vlekken’ voorkomt. Een AI-analyse van de anonieme chats brengt in kaart hoe medewerkers naar bepaalde thema’s kijken, welke ideeën daarbij naar boven komen, en waar het spanningsveld tussen verschillende perspectieven zit.",
-      "geregistreerd": "2026-07-02",
+      "geregistreerd": "2026-12-14",
       "id": "29564213",
       "impactassessment": "Ja",
       "juridische_basis": "",
@@ -4574,7 +4574,7 @@
     },
     {
       "doel": "Gemeenten maken gebruik van verschillende technologieën voor toezicht en handhaving in de openbare ruimte. ANPR (Automatic Number Plate Recognition) is specifiek ontwikkeld om kentekens automatisch te registreren en te herkennen. Deze technologie is voortgekomen uit OCR (Optical Character Recognition). ANPR wordt ingezet voor het berekenen van reistijden, verkeershandhaving, toegangscontrole en het opsporen van gestolen voertuigen. In tegenstelling tot ANPR richt vormherkenning zich op het herkennen van specifieke objecten of patronen, zoals bijvoorbeeld een cirkel in plaats van letters of tekens. Op basis van de vorm wordt vastgesteld waar het om gaat. Vormherkenning maakt gebruik van algoritmen die visuele kenmerken analyseren en wordt bijvoorbeeld toegepast voor het monitoren van drukte, het signaleren van zwerfafval of het verbeteren van de openbare veiligheid. Denk hierbij aan de vraag of er sprake is van een zwaar voertuig, dat op basis van zijn vorm als voertuigklasse wordt geïdentificeerd. Het onderscheid zit daarmee in de functionaliteit: ANPR-technologie is uitsluitend gericht op kentekens, terwijl vormherkenning breder inzetbaar is voor de visuele analyse van de omgeving. ANPR-technologie kent vier toepassingen: (1) milieuzone – controle op toegestane brandstof, (2) zero-emissiezone – controle op voertuigen zonder brandstofmotor, (3) zone voor zwaar verkeer, en (4) afgesloten doorgaand verkeer – beperkte toegangszone of verkeersfilters. Met ANPR-technologie is meer mogelijk dan alleen het herkennen van vormen, zoals bij vormherkenning. De mate waarin privacygevoelige informatie wordt verwerkt verschilt van die bij vormherkenning. Om die reden heeft de gemeente Amsterdam ervoor gekozen om ANPR-technologie en vormherkenning afzonderlijk op te nemen in het landelijk algoritmeregister.",
-      "geregistreerd": "2026-03-05",
+      "geregistreerd": "2026-12-14",
       "id": "32576955",
       "impactassessment": "Ja",
       "juridische_basis": "Voor nadere informatie over deze algoritmen kunt u het register raadplegen. Daar vindt u aparte overzichten over objectdetectie afval, druktebeeld en beeldherkenning reclamebelasting.",
@@ -5138,7 +5138,7 @@
     },
     {
       "doel": "De CSR-manager (CFP Green Buildings) maakt gebruik van verschillende datasets om de energiebesparingsopties van gebouwen te identificeren, bepalen en rapporteren. Het advies dat door de applicatie wordt gegenereerd helpt de gemeente Amsterdam bij het verduurzamen van het gemeentelijk vastgoed. Het geeft per pand inzicht in de verduurzamingsmogelijkheden, de kosten ervan, en de bijbehorende CO2 besparing.",
-      "geregistreerd": "2025-09-09",
+      "geregistreerd": "2026-12-14",
       "id": "34637669",
       "impactassessment": "Onbekend",
       "juridische_basis": "",
@@ -5329,13 +5329,13 @@
       "url": "https://algoritmes.overheid.nl/nl/algoritme/35229357"
     },
     {
-      "doel": "Het doel van het pilot is om incidenten in de openbare ruimte eerder te herkennen. Met behulp van een algoritme kan de geluidsensor de type geluidsbron achterhalen. In het geval van bepaalde geluidsbronnen, zoals rinkelend glas of schreeuwen zal de camera toezichtruimte een aandachtsmelding krijgen. De persoon in de camera toezichtruimte kan via de camera de situatie beoordelen en eventueel passende maatregelen nemen. Op deze manier gaan we slimmer en efficiënter te werk.",
-      "geregistreerd": "2025-09-10",
+      "doel": "Het doel van de pilot is om incidenten in de openbare ruimte eerder te herkennen. Met behulp van een algoritme kan de geluidsensor de type geluidsbron achterhalen. In het geval van bepaalde geluidsbronnen, zoals rinkelend glas of schreeuwen zal de camera toezichtruimte een aandachtsmelding krijgen. De persoon in de camera toezichtruimte kan via de camera de situatie beoordelen en eventueel passende maatregelen nemen. Op deze manier gaan we slimmer en efficiënter te werk.",
+      "geregistreerd": "2026-12-14",
       "id": "35337629",
       "impactassessment": "Onbekend",
       "juridische_basis": "",
       "organisatie": "Gemeente Amsterdam",
-      "status": "in_gebruik",
+      "status": "buiten_gebruik",
       "title": "Geluidsensoren: Slimme geluidsmeter",
       "toegevoegd": "2026-05-13",
       "url": "https://algoritmes.overheid.nl/nl/algoritme/35337629"
@@ -5390,7 +5390,7 @@
     },
     {
       "doel": "Doordat de slimme verkeerslichten in staat zijn het verkeer te ‘herkennen’, wordt het mogelijk om bepaalde verkeersstromen voorrang te geven boven andere. Bijvoorbeeld grote groepen fietsers, openbaar vervoer en (zwaar) vrachtverkeer. Zo kan het verkeer op drukke kruispunten efficiënter doorrijden.",
-      "geregistreerd": "2025-09-10",
+      "geregistreerd": "2026-12-14",
       "id": "35552693",
       "impactassessment": "Onbekend",
       "juridische_basis": "",
@@ -5930,7 +5930,7 @@
     },
     {
       "doel": "De doelen van het verwerken van een persoonsgegeven en voor de inzet van rekenregels binnen het Langzaam Verkeer Monitoringssysteem Amsterdam zijn: - Het vermijden en beheersen van onveilige situaties (veiligheid); - Een goede voetgangersbereikbaarheid van publieksfuncties en goede doorstroming van het verkeer in een groter gebied rond de drukke locaties (bereikbaarheid en doorstroming); - Een kwalitatief hoogwaardige openbare ruimte waarin voetgangers zich welkom, veilig en comfortabel voelen (kwaliteit en comfort).",
-      "geregistreerd": "2026-07-02",
+      "geregistreerd": "2026-12-14",
       "id": "37686130",
       "impactassessment": "Ja",
       "juridische_basis": "De gemeente Amsterdam voert Langzaam Verkeer monitoring in de openbare ruimte uit in het kader van artikel 2 van de Wegenverkeerswet 1994 (Wvw 1994). De gemeente Amsterdam is wegbeheerder. Vanuit die rol is er een verantwoordelijkheid voor een verkeersveilige, vlotte doorstroming van verkeer alsmede het bereikbaar houden van publieksfuncties. Dit geldt ook voor langzaam verkeer en voetgangersstromen. De gemeente verwerkt deze gegevens voor de uitvoering van een taak van algemeen belang, namelijk het bevorderen van een veilige, bereikbare en comfortabele openbare ruimte.",
@@ -9349,11 +9349,11 @@
       "url": "https://algoritmes.overheid.nl/nl/algoritme/52368282"
     },
     {
-      "doel": "De anonimiseringssoftware wordt ingezet om invulling te geven aan enerzijds transparantie en anderzijds aan de noodzakelijke bescherming van de personen en bedrijven op wie de documenten betrekking hebben.",
-      "geregistreerd": "2025-04-29",
+      "doel": "Het algoritme zorgt ervoor dat persoonlijke informatie veilig is. Het maakt gevoelige informatie anoniem. Zo blijft de privacy van mensen beschermd.",
+      "geregistreerd": "2026-12-15",
       "id": "52394384",
       "impactassessment": "Onbekend",
-      "juridische_basis": "Algemene verordening gegevensbescherming (AVG) Wet open overheid (WOO)",
+      "juridische_basis": "Wet open overheid Wet elektronische publicaties",
       "organisatie": "Gemeente Woensdrecht",
       "status": "in_gebruik",
       "title": "Anonimiseren",
@@ -11126,7 +11126,7 @@
     },
     {
       "doel": "Cameratoezicht kan ingesteld worden om de openbare orde te handhaven als dit noodzakelijk is. Cameratoezicht heeft verschillende functies. - Cameratoezicht vergroot de efficiëntie en effectiviteit van het optreden van de politie, gemeentelijke handhavers en hulpdiensten. Het helpt politie, handhaving en toezichthouders om sneller ter plaatse te zijn; - Daarnaast werkt cameratoezicht preventief: het draagt bij aan het voorkomen van openbare ordeproblemen en strafbare feiten. - Cameratoezicht heeft ook een repressieve functie: politie en justitie kunnen de camerabeelden gebruiken voor opsporingsdoeleinden; - Tot slot zorgt cameratoezicht ervoor dat burgers en ondernemers zich veiliger voelen. Aan iedereen die een cameratoezichtgebied betreedt, moet dit op duidelijke wijze kenbaar zijn gemaakt. Dit gebeurt door borden te plaatsen en omwonenden en ondernemers in het betreffende gebied te informeren. Het besluit waarin de burgemeester bekendmaakt dat er een cameratoezichtgebied wordt aangewezen, wordt gepubliceerd. De opgenomen camerabeelden worden live bekeken en/of opgeslagen. Het live bekijken gebeurt alleen op de dagen en tijdstippen dat dit noodzakelijk is, onder regie van de politie. De politie is de enige instantie die vrij toegang heeft tot de servers waar de beelden opgeslagen zijn. De gemeente heeft zelf geen toegang tot de servers. De camera’s staan altijd aan maar de beelden worden niet altijd live bekeken.",
-      "geregistreerd": "2026-07-02",
+      "geregistreerd": "2026-12-14",
       "id": "58953176",
       "impactassessment": "Ja",
       "juridische_basis": "",
@@ -11774,12 +11774,12 @@
     },
     {
       "doel": "Doel van de gedragsinterventiestudie is om seksueel risicogedrag te verminderen en de kans op het oplopen van een hepatitis C-virus (HCV) herinfectie te verkleinen bij mannen die seks hebben met mannen die een HCV infectie hebben gehad. De studieevalueert in hoeverre twee interventies, afzonderlijk en gecombineerd, een gunstige invloed hebben op het risicogedrag. De doorlooptijd van de studie is 2,5 tot 3 jaar. Voor de studie wordt een overkoepelende website ontwikkeld. Deelnemers ontvangen vragenlijsten en krijgen, afhankelijk van de interventiestudiegroep waarin ze willekeurig zijn ingedeeld, toegang tot de online gedragsinterventie, testinterventie of beide interventies",
-      "geregistreerd": "2025-01-15",
+      "geregistreerd": "2026-12-14",
       "id": "62444981",
       "impactassessment": "Ja",
       "juridische_basis": "De betrokkene moet ondubbelzinnig toestemming geven. Hij of zij heeft een toestemmingsformulier ondertekend vóór deelname aan het onderzoek. Je mag persoonsgegevens pas verwerken als er een rechtmatige grondslag voor aanwezig is (art. 5 en 6 AVG). De AVG kent de volgende grondslagen: a. ondubbelzinnige toestemming van de betrokkene, b. de verwerking van persoonsgevens is noodzakelijk voor de uitvoering van een overeenkomst waarbij de betrokkene partij is, of om op verzoek van de betrokkene maatregelen te nemen voordat een overeenkomst wordt afgesloten; c. de verwerking is noodzakelijk om te voldoen aan een wettelijke verplichting die rust op degene die verantwoordelijk is voor de verwerking van de persoonsgegevens.; d. de verwerking is noodzakelijk om de vitale belangen van de betrokkene of van een andere natuurlijke persoon te beschermen; e. de verwerking is noodzakelijk voor de vervulling van een taak van algemeen belang of van een taak in het kader van de uitoefening van het openbaar gezag die is opgedragen aan de verantwoordelijke voor de verwerking van de persoonsgegevens; f. de verwerking is noodzakelijk voor de behartiging van de gerechtvaardigde belangen van de verantwoordleijke voor de verwerking van de persoonsgegeven, of van een derde, behalve wanneer de belangen of de grondrechten en de fundamentele vrijheden van de betrokkene die tot bescherming van persoonsgegevens nopen, zwaarder wegen dan die belangen, met name wanneer de betrokkene een kind is.",
       "organisatie": "Gemeente Amsterdam",
-      "status": "in_gebruik",
+      "status": "buiten_gebruik",
       "title": "ICECREAM",
       "toegevoegd": "2026-05-13",
       "url": "https://algoritmes.overheid.nl/nl/algoritme/62444981"
@@ -13478,7 +13478,7 @@
     },
     {
       "doel": "Het digitaal toegankelijk en doorzoekbaar maken van historische handgeschreven documenten voor onderzoekers en andere geïnteresseerden. Geen impact.",
-      "geregistreerd": "2026-07-02",
+      "geregistreerd": "2026-12-14",
       "id": "68547699",
       "impactassessment": "Onbekend",
       "juridische_basis": "",
@@ -14773,6 +14773,18 @@
       "url": "https://algoritmes.overheid.nl/nl/algoritme/75863669"
     },
     {
+      "doel": "De gemeente Amsterdam past de Wet Bibob toe om te voorkomen dat zij criminele of ondermijnende activiteiten faciliteert bij het verlenen van rechtsbeschikkingen, zoals het verlenen van een vergunning. Integrity ondersteunt onderzoekers in dit proces bij het verzamelen, structureren en vergelijken van gegevens. Het doel is om onderzoeken efficiënter en consistenter uit te voeren, de doorlooptijd te verkorten en de kans te verkleinen dat relevante aandachtspunten over het hoofd worden gezien. Integrity vervult uitsluitend een ondersteunende rol. Het algoritme genereert bevindingen: signalen die wijzen op afwijkingen, onvolledigheden of tegenstrijdigheden in de aangeleverde informatie. Het systeem kent geen risicoscores toe en neemt geen besluiten. Het algoritme voert uitsluitend controles uit die nu ook handmatig door de onderzoekers gedaan worden. Bevindingen en controles worden gevalideerd door een onderzoeker. Aan de bevindingen van het systeem zijn geen directe rechtsgevolgen verbonden. De beoordeling, duiding en besluitvorming vinden altijd plaats door een onderzoeker volgens het human-in-the-loop principe. De impact voor de organisatie is een hogere onderzoekscapaciteit en consistentere onderzoeken.",
+      "geregistreerd": "2026-12-14",
+      "id": "75934776",
+      "impactassessment": "Ja",
+      "juridische_basis": "",
+      "organisatie": "Gemeente Amsterdam",
+      "status": "in_gebruik",
+      "title": "Avendar - Integrity",
+      "toegevoegd": "2026-12-16",
+      "url": "https://algoritmes.overheid.nl/nl/algoritme/75934776"
+    },
+    {
       "doel": "Het doel van de e-diensten met het onderliggende algoritme is inwoners en ondernemers maximaal ondersteunen/begeleiden bij een digitale aanvraag. Daardoor kan deze aanvraag juist en volledig worden ingediend. Het algoritme controleert verschillende gegevens van de inwoner. Als er geen aanvullende gegevens nodig zijn van de inwoner en er geen handmatige acties of controles van de gemeente zijn vereist (zoals bijvoorbeeld ondertekening) om de aanvraag te verwerken, dan kan deze verwerkt worden zonder tussenkomst van een burgerzakenmedewerker. Zijn er wel aanvullende gegevens, controles of acties nodig, dan komt de aanvraag/aangifte altijd terecht in een werklijst. Daar wordt deze gecontroleerd door een burgerzakenmedewerker. Het algoritme kan alleen automatisch een aanvraag/aangifte goedkeuren. Een aanvraag/aangifte afkeuren kan alleen de burgerzakenmedewerker. De impact is dat een dergelijke aanvraag efficiënt kan worden afgehandeld door de gemeente; een inwoner/bedrijf heeft namelijk diverse stappen (werkzaamheden) al uitgevoerd, waardoor de ambtenaar meer tijd overhoudt voor de bijzondere en/of ingewikkelde aangiften/aanvragen die de gemeente ontvangt. In een aantal gevallen kan deze aanvraag zelfs volledig automatisch worden verwerkt. De kwaliteit van de dienstverlening gaat door deze diensten omhoog, net als de kwaliteit van de gegevens in de BRP.",
       "geregistreerd": "2025-03-31",
       "id": "75946148",
@@ -15506,12 +15518,12 @@
     },
     {
       "doel": "Dit betreft wetenschappelijk onderzoek met AMS Institute en TU Delft. Het algoritme wordt gebruikt om signalen die binnenkomen in de mmWave sensor om te zetten in een getal dat het van het aantal mensen voor de sensor representeert. Dit is bedoeld om een privacy vriendelijker alternatief te hebben voor voetganger-telcameras in de stad. Er is een pilotsetting op het Marineterrein.",
-      "geregistreerd": "2025-09-10",
+      "geregistreerd": "2026-12-14",
       "id": "78991981",
       "impactassessment": "Onbekend",
       "juridische_basis": "",
       "organisatie": "Gemeente Amsterdam",
-      "status": "ontwikkeling",
+      "status": "buiten_gebruik",
       "title": "MM Wave sensing pilot",
       "toegevoegd": "2026-05-13",
       "url": "https://algoritmes.overheid.nl/nl/algoritme/78991981"
@@ -15602,7 +15614,7 @@
     },
     {
       "doel": "Om de werkzoekende te ondersteunen in zijn oriëntatie of zoektocht naar werk biedt de gemeente Amsterdam de burger een online matchingsplatform als instrument aan. De werkzoekende kan een persoonlijk profiel aanmaken, eventueel met ondersteuning van de klantbegeleider. Dit persoonlijke profiel bestaat uit een aantal onderwerpen: kwaliteiten, beschikbaarheid, belastbaarheid, motivatie, interesses en ervaring. Vanuit dit persoonlijke profiel kan de werkzoekende ter oriëntatie inzicht krijgen in potentiële functies en beroepen die bij het profiel en daarmee deze werkzoekende passen, inclusief een overzicht van de actuele arbeidsmarktdata over de beroepen/ functies. De werkzoekende kan zelf in de vacatures zoeken of op basis van zijn profiel of filters zoekopdrachten aanmaken, waarmee de werkzoekende automatisch vacatures ontvangt (met een notificatie via e-mail). Binnen het online matchingsplatform kunnen werkzoekende zoeken in alle online gepubliceerde vacatures in Nederland plus de vacatures die de gemeente en het UWV voor hen hebben geacquireerd. Het persoonlijke profiel kan worden ingezien door professionals die de Amsterdammer ondersteunen in het oriënteren op en vinden van werk. Nadat zowel de Amsterdammer als de klantbegeleider het persoonlijke profiel zichtbaar hebben gemaakt, wordt het persoonlijke profiel inzichtelijk voor werkgevers die vanuit het Werkgeversservicepunt toegang hebben gekregen tot het platform. Het profiel is niet zichtbaar voor andere werkzoekenden.",
-      "geregistreerd": "2026-12-07",
+      "geregistreerd": "2026-12-14",
       "id": "79334684",
       "impactassessment": "Ja",
       "juridische_basis": "",
@@ -16069,8 +16081,8 @@
       "url": "https://algoritmes.overheid.nl/nl/algoritme/81985177"
     },
     {
-      "doel": "Met behulp van applicatie wordt het proces van het bepalen van de loonwaarde ondersteund. Het doel van de applicatie is om op uniforme wijze de loonwaarde te bepalen; hiervoor is sinds 2021 een landelijke methodiek beschikbaar. Vanuit de Participatiewet kunnen uitkeringsgerechtigden een beroep doen op begeleiding en het instrumentarium van de directie Werk en Participatie. Als een persoon een vermoedelijke arbeidsbeperking heeft, dan kan een loonwaardebepaling worden ingezet om de verminderde arbeidsproductiviteit te meten. Op het moment dat de productiviteit van een werknemer lager ligt dan een gemiddelde werknemer kun je als werkgever hiervoor een compensatie krijgen in de vorm van loonkostensubsidie. De hoogte van de loonkostensubsidie wordt vastgesteld door een loonwaardedeskundige in de vorm van een loonwaardemeting. Door een arbeidsbeperking is de werknemer niet in staat de volledige productiviteit te bieden. De gemeente subsidieert op dat moment een deel van de loon- en begeleidingskosten. De niet geleverde productie wordt gemeten en gecompenseerd met een loonkostensubsidie aan de werkgever die de vastgestelde loonwaarde aanvult tot het niveau van het wettelijk minimumloon. De uniforme loonwaarde methodiek berekent de (verminderde) arbeidsproductiviteit van een werknemer op van de drie variabelen: tempo, kwaliteit en netto werktijd.",
-      "geregistreerd": "2025-09-10",
+      "doel": "De applicatie helpt bij het bepalen van de loonwaarde. Dit gebeurt volgens de landelijke methodiek die sinds 2021 beschikbaar is. Het doel is om de loonwaarde op een eenduidige manier vast te stellen. Vanuit de Participatiewet kunnen uitkeringsgerechtigden een beroep doen op begeleiding en het instrumentarium van de directie Werk en Participatie. Als een persoon een vermoedelijke arbeidsbeperking heeft, dan kan een loonwaardebepaling worden ingezet om de verminderde arbeidsproductiviteit te meten. Op het moment dat de productiviteit van een werknemer lager ligt dan een gemiddelde werknemer kun je als werkgever hiervoor een compensatie krijgen in de vorm van loonkostensubsidie. De hoogte van de loonkostensubsidie wordt vastgesteld door een loonwaardedeskundige in de vorm van een loonwaardemeting. Door een arbeidsbeperking is de werknemer niet in staat de volledige productiviteit te bieden. De gemeente subsidieert op dat moment een deel van de loon- en begeleidingskosten. De niet geleverde productie wordt gemeten en gecompenseerd met een loonkostensubsidie aan de werkgever die de vastgestelde loonwaarde aanvult tot het niveau van het wettelijk minimumloon. De uniforme loonwaarde methodiek berekent de (verminderde) arbeidsproductiviteit van een werknemer op van de drie variabelen: tempo, kwaliteit en netto werktijd.",
+      "geregistreerd": "2026-12-14",
       "id": "82118512",
       "impactassessment": "Ja",
       "juridische_basis": "",
@@ -20138,7 +20150,7 @@
     },
     {
       "doel": "Op 4 maart 2020 liet de gemeente Amsterdam in haar datalab aan een grote groep belangstellenden zien hoe ze momenteel bij plaatsingen via rijdende camera’s kan registreren. Doel was tijdig in beeld te brengen waar afval stond, én gescheiden in te zamelen (o.a. karton, elektrische apparaten, kerstbomen, matrassen en vuilniszakken) zodat bepaalde stromen beter gerecycled kunnen worden, maar ook werd voorkomen dat er onnodig (dubbel) naar locaties werd gereden. Het product bleek echter nog niet naar verwachting te functioneren. Het kon slecht 2 typen afval detecteren en de extra stroom detectie data kon nog niet effectief samengebracht worden met de meldingen stroom van burgers en eigen personeel waardoor risico op onnodig rijden naar locaties niet kon worden opgelost. Daarnaast moest het product worden herbouwd. Door A&G werd afgezien van een vervolg. Het product is nooit gemaakt en in gebruik genomen.",
-      "geregistreerd": "2025-09-10",
+      "geregistreerd": "2026-12-14",
       "id": "98711983",
       "impactassessment": "Onbekend",
       "juridische_basis": "",
@@ -20425,7 +20437,7 @@
       "url": "https://algoritmes.overheid.nl/nl/algoritme/99734350"
     }
   ],
-  "count": 1702,
-  "fetched_at": "2026-12-15T06:22:04Z",
+  "count": 1703,
+  "fetched_at": "2026-12-16T06:16:01Z",
   "source_url": "https://algoritmes.overheid.nl/api/algoritme/NLD"
 }
