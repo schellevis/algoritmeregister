@@ -206,9 +206,9 @@
     },
     {
       "doel": "Het doel van dit algoritme is om eraan bij te dragen dat informatie die wordt verzonden per e-mail op de juiste wijze wordt beveiligd. Ofwel: niet met te weinig beveiligingsmaatregelen, maar ook niet met te veel. Het algoritme levert hier een bijdrage aan door verzenders van een e-mail te attenderen op gevoelige informatie en aan te moedigen deze informatie vervolgens veilig te verzenden. Als zij hiervoor kiezen dan wordt de e-mail beveiligd met encryptie, tweefactorauthenticatie voor de ontvanger, intrekmogelijkheid en logging. Dit zorgt ervoor dat gevoelige informatie wordt beveiligd, terwijl ongevoelige informatie toegankelijk is zonder extra frictie voor de ontvanger. Het algoritme heeft alleen impact op het proces van het verzenden van e-mails en raakt niet aan de materiële rechtspositie van burgers of bedrijven.",
-      "geregistreerd": "2026-11-11",
+      "geregistreerd": "2026-12-16",
       "id": "12143274",
-      "impactassessment": "Onbekend",
+      "impactassessment": "Ja",
       "juridische_basis": "",
       "organisatie": "Gemeente Aalsmeer",
       "status": "in_gebruik",
@@ -3794,13 +3794,13 @@
     },
     {
       "doel": "Het algoritme dat Uitvoeringsorganisatie Herstel Toeslagen (UHT) heeft ontwikkeld voor de problemen met de kinderopvangtoeslag heeft een duidelijk en belangrijk doel: het bieden van effectieve ondersteuning aan de bijna 70.000 mensen die zich als mogelijk gedupeerde hebben aangemeld voor herstel. Door de complexiteit en omvang van de situatie was het noodzakelijk om een gestructureerde aanpak te ontwikkelen die ervoor zorgt dat iedereen de hulp krijgt die nodig is, of het nu gaat om financiële compensatie, schuldhulp, of nazorg. Vanaf het moment dat een ouder zich aanmeldt, begint het systeem met het verzamelen en analyseren van essentiële gegevens. Het doel is om een helder beeld te krijgen van hun situatie. Bijvoorbeeld, het systeem kijkt of een ouder onder bewind staat, wat invloed heeft op de manier waarop hun schulden worden behandeld. Een ander voorbeeld is als een ouder in het buitenland woont. Hier wordt dan rekening mee gehouden, zodat ook die ouder de passende hulp ontvangt. Een belangrijk onderdeel van het algoritme is dat het naar verschillende dingen kijkt om het proces te verbeteren voor de mensen die gedupeerd zijn. Zo kijkt het onder andere naar: • wie als gedupeerden worden gezien aan de hand van de uitkomst van de eerste toets en de integrale beoordeling, • of er dubbele aanvragen zijn, • of mensen onterecht in de wacht staan, • of ze wel of geen bepaalde brieven zouden moeten krijgen en • welke ouders zich hebben afgemeld. Op deze manier verzamelt het algoritme informatie en kijkt het naar de beste manier om de gedupeerden te helpen, zodat ze de juiste ondersteuning krijgen. Dit kan snel of met meer details zijn, afhankelijk van wat nodig is. Bovendien ondersteunt het algoritme bij het maken en beheren van stuurinformatie, zoals dashboards en cijfers op de website. Verder helpt het bij het koppelen van nieuwe regelingen aan ouders die gedupeerd zijn. Ook zorgt het algoritme ervoor dat ouders die niet gedupeerd zijn, goed worden behandeld. Kortom, het algoritme is een cruciaal instrument in de inspanningen om de gedupeerden van de problemen met de kinderopvangtoeslag te ondersteunen. Het zorgt ervoor dat hulpverlening niet alleen sneller en efficiënter verloopt, maar ook dat deze nauwkeurig is afgestemd op de unieke behoeften van elke ouder. Deze aanpak draagt bij aan het herstellen van vertrouwen en biedt gedupeerden een route naar herstel en ondersteuning in een uitdagende periode.",
-      "geregistreerd": "2026-09-18",
+      "geregistreerd": "2026-12-16",
       "id": "28676629",
       "impactassessment": "Ja",
       "juridische_basis": "Wet hersteloperatie toeslagen Voor meer informatie zie: https://wetten.overheid.nl en https://wetten.overheid.nl/BWBR0047436/2026-01-01/0",
       "organisatie": "Dienst Toeslagen",
       "status": "in_gebruik",
-      "title": "Overzicht status gedupeerden",
+      "title": "Overzicht status gedupeerden - UHT",
       "toegevoegd": "2026-07-23",
       "url": "https://algoritmes.overheid.nl/nl/algoritme/28676629"
     },
@@ -4957,6 +4957,18 @@
       "url": "https://algoritmes.overheid.nl/nl/algoritme/33983918"
     },
     {
+      "doel": "Als u ziek wordt, heeft u misschien recht op een Ziektewet-uitkering. Krijgt u een kind of neemt u een kind in uw gezin op, dan kunt u misschien verlof opnemen en daarvoor een uitkering krijgen volgens de Wet arbeid en zorg (WAZO). U of uw werkgever vraagt de uitkering aan. Met het algoritme beoordeelt UWV of u recht heeft op de uitkering. Medewerkers zijn alleen nodig als het algoritme een aanvraag niet kan beoordelen. Zij hebben hierdoor meer tijd voor uitzonderingsgevallen.",
+      "geregistreerd": "2026-12-16",
+      "id": "34139442",
+      "impactassessment": "Ja",
+      "juridische_basis": "Ziektewet https://wetten.overheid.nl/BWBR0001888 Wet arbeid en Zorg https://wetten.overheid.nl/BWBR0013008",
+      "organisatie": "Uitvoeringsinstituut Werknemersverzekeringen",
+      "status": "in_gebruik",
+      "title": "Automatisch verwerken Ziektewet- en WAZO-aanvragen",
+      "toegevoegd": "2026-12-17",
+      "url": "https://algoritmes.overheid.nl/nl/algoritme/34139442"
+    },
+    {
       "doel": "De inzet van de iVRI's draagt bij aan een efficiënte doorstroming en bereikbaarheid op kruispunten op een veilige en rechtvaardige manier (zonder dat mensen voor niks staan te wachten en een logische volgorde). Het draagt bij aan de opgave mobiliteit van de provincie. De inzet van verkeerslichten in hte algemeen is noodzakelijk om de taak als wegbeheerder van provinciale wegen op een efficiënte manier uit te kunnen voeren. Het algoritme heeft invloed op verkeersdeelnemers (automobilisten, voetgangers, fietsers, vrachtwagens, openbaar vervoer (OV), nood- en hulpdiensten, etc) omdat het de kleur van de verkeerslichten bepaalt en hoe lang iedere verkeersdeelnemer moet wachten. iVRI’s kunnen een vorm van prioriteit geven aan verkeersdeelnemers. Bijvoorbeeld als een ambulance met spoed aan komt rijden, maar ook aan bijvoorbeeld een groep fietsers of een colonne vrachtwagens. Er zijn verschillende vormen van prioriteit. Absolute prioriteit (afkappen van andere richtingen) wordt bijvoorbeeld gebruikt voor nood- en hulpdiensten en geconditioneerde prioriteit (het verkeerslicht probeert naar een weggebruiker “toe te regelen”) in andere gevallen. Het prioriteitenkader van de provincie en lokale omstandigheden bepalen de mate van prioriteit per verkeersdeelnemer.",
       "geregistreerd": "2024-11-08",
       "id": "34151769",
@@ -5018,13 +5030,13 @@
     },
     {
       "doel": "Het algoritme heeft als doel om een dataset te genereren die behandelaren helpt om vast te stellen welke (pleeg)kinderen in aanmerking komen voor de tegemoetkoming en ondersteuning vanuit de kindregeling. Zij ontvangen een geldbedrag en extra ondersteuning. Het bedrag is afhankelijk van de leeftijd van het kind en bedraagt maximaal €10.000. Het gaat om (pleeg)kinderen van gedupeerde ouders en (pleeg)kinderen van huidige toeslagpartners van gedupeerde ouders en (pleeg)kinderen van gedupeerde ex-toeslagpartners van de gedupeerde ouder. Door het algoritme te gebruiken, worden (pleeg)kinderen van gedupeerde ouders efficiënt, nauwkeurig en consistent herkend. Op deze manier kunnen (pleeg)kinderen die recht hebben op de kindregeling zo snel mogelijk geholpen worden. Het algoritme wordt ook ingezet bij de uitvoering van de kindregeling door ervoor te zorgen dat de juiste brieven worden verstuurd naar de diverse groep kinderen.",
-      "geregistreerd": "2026-08-13",
+      "geregistreerd": "2026-12-16",
       "id": "34319693",
       "impactassessment": "Ja",
       "juridische_basis": "Wet hersteloperatie toeslagen, Afdeling 2.2 (artikel 2.10 t/m 2.13a) en artikel 6.12 lid 3 Wht - Uitvoeringswet algemene verordening gegevensbescherming - Wet algemene bepalingen burgerservicenummer - Archiefwet 1995 - Selectielijsten Dienst Toeslagen Voor meer informatie zie https://wetten.overheid.nl en https://wetten.overheid.nl/BWBR0047436/2024-04-22/1",
       "organisatie": "Dienst Toeslagen",
       "status": "in_gebruik",
-      "title": "Populatiebepaling kindregeling",
+      "title": "Populatiebepaling kindregeling - UHT",
       "toegevoegd": "2026-05-13",
       "url": "https://algoritmes.overheid.nl/nl/algoritme/34319693"
     },
@@ -9527,6 +9539,18 @@
       "title": "Tekstanalyse",
       "toegevoegd": "2026-05-13",
       "url": "https://algoritmes.overheid.nl/nl/algoritme/52979734"
+    },
+    {
+      "doel": "Binnen Bezwaar, Beroep en Ingebrekestelling worden verschillende algoritmes gebruikt ter ondersteuning van medewerkers bij de uitvoering van hun werkzaamheden. Deze algoritmes worden onder meer gebruikt voor het ordenen en beschikbaar stellen van informatie uit dossiers, het bewaken van termijnen, het bieden van inzicht in de voortgang van werkzaamheden en de werkvoorraad en het ondersteunen van de beoordeling van zaken. Daarnaast helpen algoritmes bij het inzichtelijk maken welke regelingen of voorzieningen mogelijk van toepassing zijn op een burger en ondersteunen zij medewerkers bij de behandeling en afhandeling van bezwaren en beroepen. Daarnaast wordt de Bezwaarmatchingstool gebruikt. Dit is een AI-toepassing die medewerkers helpt bij het vinden van eerder behandelde bezwaren die inhoudelijk vergelijkbaar zijn met een nieuw bezwaar. Door deze toepassingen hebben medewerkers sneller toegang tot relevante informatie en vergelijkbare zaken. Hierdoor kunnen dossiers efficiënter worden behandeld en wordt de kans vergroot dat vergelijkbare bezwaren op een consistente manier worden beoordeeld. De toepassingen nemen geen besluiten en bepalen niet de uitkomst van een bezwaar. De uiteindelijke beoordeling en beslissing worden altijd door een medewerker genomen.",
+      "geregistreerd": "2026-12-16",
+      "id": "53211590",
+      "impactassessment": "Ja",
+      "juridische_basis": "· Wet hersteloperatie toeslagen · Algemene wet bestuursrecht · Uitvoeringswet algemene verordening gegevensbescherming · Wet algemene bepalingen Burgerservicenummer · Archiefwet 1995 · Selectielijsten Dienst Toeslagen · Algemene Verordening Gegevensbescherming",
+      "organisatie": "Dienst Toeslagen",
+      "status": "in_gebruik",
+      "title": "Bezwaar, Beroep en Ingebrekestelling - UHT",
+      "toegevoegd": "2026-12-17",
+      "url": "https://algoritmes.overheid.nl/nl/algoritme/53211590"
     },
     {
       "doel": "ReadSpeaker zorgt ervoor dat meer mensen onze websites kunnen begrijpen, ook mensen die slechtziend zijn en mensen die niet (goed) kunnen lezen. Ook kan de bezoeker ervoor kiezen de teksten nóg eenvoudiger te maken om ze beter te begrijpen.",
@@ -15998,13 +16022,13 @@
     },
     {
       "doel": "Het algoritme heeft als doel om een dataset te genereren om vast te stellen welke ex-toeslagpartners mogelijk recht hebben op de ex-toeslagpartnerregeling. Daarnaast ondersteunt het algoritme behandelaars bij het beoordelen van dit recht op deze regeling. Ex-toeslagpartners die in aanmerking komen voor de regeling ontvangen een vaste vergoeding van €10.000. Daarnaast kunnen zij brede ondersteuning van de gemeente krijgen waar zij wonen, inclusief hulp bij schulden en ondersteuning bij aanvullende schade. Door het algoritme te gebruiken worden ex-toeslagpartners van gedupeerde ouders efficiënt, nauwkeurig en consistent herkend. Op deze manier kunnen ex-toeslagpartners die recht hebben op de ex-toeslagpartnerregeling zo snel mogelijk geholpen worden. Ex-toeslagpartners moeten zichzelf voor deze regeling aanmelden. Het algoritme wordt ook ingezet bij de uitvoering van de ex-toeslagpartnerregeling. Zo helpt het algoritme dat een ex-toeslagpartner van gedupeerde ouders de tegemoetkoming, de juiste brieven en verdere hulp krijgt.",
-      "geregistreerd": "2026-09-18",
+      "geregistreerd": "2026-12-16",
       "id": "81765166",
       "impactassessment": "Ja",
       "juridische_basis": "De wettelijke grondslag en het gebruik en verzamelen van gegevens is geregeld in de: - Wet hersteloperatie toeslagen, Afdeling 2.3 (artikelen 2.14g – 2.14i ) en artikel 6.12 lid 3, 4 en 6 onder c, 12 t/m 17 Wht - Uitvoeringswet Algemene verordening gegevensbescherming - Wet algemene bepalingen Burgerservicenummer - Archiefwet 1995",
       "organisatie": "Dienst Toeslagen",
       "status": "in_gebruik",
-      "title": "Ex-toeslagpartnerregeling",
+      "title": "Ex-toeslagpartnerregeling - UHT",
       "toegevoegd": "2026-08-14",
       "url": "https://algoritmes.overheid.nl/nl/algoritme/81765166"
     },
@@ -19550,13 +19574,13 @@
     },
     {
       "doel": "Het doel van de inzet van het algoritme is om het proces rondom de beoordeling van gedupeerde ouders zo efficiënt en uitvoerbaar mogelijk te maken. Het hoofddoel is om tijdig en zorgvuldig vast te stellen of een ouder als gedupeerde moet worden aangemerkt en om behandelaars hierbij op een consistente en ondersteunende wijze te faciliteren. Als subdoelen gelden dat het algoritme een alternatief biedt voor volledige handmatige beoordeling van alle dossiers, wat gezien het grote aantal aanmeldingen (meer dan 70.000) niet binnen redelijke termijn uitvoerbaar zou zijn. Door algoritmische ondersteuning kunnen processen aanzienlijk efficiënter verlopen. Daarnaast draagt het systeem bij aan beter inzicht in de voortgang van dossiers, waardoor toezicht op het proces en rapportage over de afhandeling worden versterkt. Daarbij zorgen de algoritmes dat dit op een consistente manier wordt gedaan en ook uitzonderingsgroepen, zoals wanneer er sprake is van strafrecht, de juiste hulp wordt gegeven.",
-      "geregistreerd": "2026-06-08",
+      "geregistreerd": "2026-12-16",
       "id": "96125351",
       "impactassessment": "Ja",
       "juridische_basis": "Wet hersteloperatie toeslagen · Uitvoeringswet algemene verordening gegevensbescherming · Wet algemene bepalingen burgerservicenummer · Archiefwet 1995 · Selectielijsten Dienst Toeslagen",
       "organisatie": "Dienst Toeslagen",
       "status": "in_gebruik",
-      "title": "KOT-regeling",
+      "title": "KOT-regeling - UHT",
       "toegevoegd": "2026-06-08",
       "url": "https://algoritmes.overheid.nl/nl/algoritme/96125351"
     },
@@ -20437,7 +20461,7 @@
       "url": "https://algoritmes.overheid.nl/nl/algoritme/99734350"
     }
   ],
-  "count": 1703,
-  "fetched_at": "2026-12-16T06:16:01Z",
+  "count": 1705,
+  "fetched_at": "2026-12-17T06:16:22Z",
   "source_url": "https://algoritmes.overheid.nl/api/algoritme/NLD"
 }
